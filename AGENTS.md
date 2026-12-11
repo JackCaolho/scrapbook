@@ -1,0 +1,18 @@
+# Scrapbook — instruções permanentes
+Projeto pessoal de Gustavo e Polly: diário de aventuras para preservar memórias por décadas, com versão digital e futura edição física expansível. Idioma pt-BR. Repositório JackCaolho/scrapbook; publicação pública autorizada pelo proprietário. Não inventar relatos, datas, sentimentos ou fotos. Não publicar amostras privadas de caligrafia sem autorização específica.
+
+## Identidade visual aprovada
+- 60% diário afetivo artesanal, 20% diário artístico de viajante, 20% diário de explorador. Nenhuma referência visual a redes sociais.
+- Paleta: marfim #F1E7D2, pergaminho #D7C3A3, tinta #302820, oliva #68715A, terracota #885447. Capa com aparência de livro artesanal, couro ou tecido; título definitivo pendente.
+- Usar a caligrafia personalizada V2 fornecida pelo proprietário, sem substituí-la silenciosamente. Alternância OpenType calt, variações sutis de letras; preservar legibilidade. Variações digitais não equivalem a novas amostras manuscritas. Verificar caracteres, acentos, números e alternância no navegador e na impressão.
+- Cada aventura ocupa exatamente duas páginas abertas: título com data e lugar, relato manuscrito e pelo menos uma fotografia física. Foto no início ou fim conforme composição; gravuras, mapas, legendas e lembranças opcionais, sem posições rígidas. Não preencher espaços vazios artificialmente. Relatos devem preservar a voz do autor e a experiência vivida.
+- Na versão digital, simular fotografia colada com discrição. Na impressão, reservar espaço vazio para foto impressa separadamente, sem sombras ou fitas falsas.
+
+## Livro físico
+Fichário expansível com aparência externa de livro, folhas individuais frente e verso. Página 1 apresentação; aventuras nas páginas 2–3, 4–5 etc. Numeração nos cantos inferiores externos. Folha 1: frente 1, verso 2; folha 2: frente 3, verso 4 etc. Não renumerar páginas já impressas sem aprovação. A4 vertical 210 x 297 mm, margem interna 25 mm, externas 15–20 mm, papel marfim fosco 180–220 g/m², foto 10 x 15 cm, 3 ou 4 argolas, sangria 3 mm se necessária: especificações provisórias a validar com gráfica. Exportar páginas A4 individuais e oferecer prévia dupla A3. Impressão progressiva no verso de folha com foto colada ainda não resolvida; não presumir que a gráfica aceita. Preferir papel e adesivo de qualidade arquivística.
+
+## Arquitetura e evolução
+Site estático GitHub Pages, sem backend inicialmente, HTML/CSS/JS e JSON. Caminhos relativos compatíveis com /scrapbook/. Separar index.html, css/, js/, data/aventuras.json, assets/fotos/, assets/gravuras/, fonts/ e documentação. Conteúdo com ID estável, data ISO, local, relato, referências de foto, composição e gravuras opcionais; distinguir demonstração de aventura real. Acrescentar histórias sem editar o motor. Manter layout estável, navegação por botões e teclado, índice, capa/contracapa, responsividade e impressão. Animação discreta de virar páginas, respeitando movimento reduzido. Futuro: editor de aventuras, prévia, volumes; não implementar antes de validar a base. Sem dependências externas desnecessárias. Não expor segredos ou credenciais.
+
+## Primeira tarefa
+Inspecionar README e branch main existentes. Importar o protótipo fornecido como referência (não como design definitivo), preservar V2, separar dados e código, corrigir impressão A4 e paginação, testar desktop/mobile e impressão, verificar overflow e fontes. Criar README com execução local, inclusão de aventura e configuração Pages (main / root). Usar somente conteúdo demonstrativo claramente identificado até receber relato real. Fazer commits pequenos, revisar diff, informar testes executados e limitações. Não declarar deploy concluído sem verificar. Não alterar identidade visual sem aprovação.
