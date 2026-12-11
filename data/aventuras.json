@@ -1,0 +1,44 @@
+{
+  "versao": 1,
+  "livro": {
+    "titulo": "Nosso diário de aventuras",
+    "subtitulo": "Memórias de uma vida a dois",
+    "volume": "Volume I · título provisório",
+    "apresentacaoTitulo": "Sobre este diário",
+    "apresentacao": [
+      "Um lugar para guardar os momentos que não queremos esquecer.",
+      "Cada aventura ocupará duas páginas abertas, com o relato preservado na voz de quem viveu e uma fotografia escolhida para acompanhar a memória."
+    ],
+    "contracapa": "Este livro cresce uma aventura de cada vez."
+  },
+  "aventuras": [
+    {
+      "id": "demonstracao-primeira-composicao",
+      "demonstracao": true,
+      "titulo": "Aventura de demonstração",
+      "data": "2026-01-01",
+      "local": "Local demonstrativo",
+      "resumoIndice": "Exemplo técnico de composição em duas páginas.",
+      "relato": {
+        "paginaEsquerda": [
+          "Este texto é apenas uma amostra técnica. Ele não descreve uma aventura real, não registra sentimentos reais e será substituído quando os relatos forem fornecidos.",
+          "A composição demonstra como a caligrafia V2, os metadados e a paginação convivem na página esquerda."
+        ],
+        "paginaDireita": [
+          "A página direita continua o espaço demonstrativo e reserva uma área para a fotografia física de 10 × 15 cm.",
+          "Novas aventuras entram somente pelo arquivo JSON e por fotografias adicionadas à pasta de ativos."
+        ]
+      },
+      "foto": {
+        "src": null,
+        "alt": "",
+        "legenda": "Espaço demonstrativo — nenhuma fotografia real publicada."
+      },
+      "composicao": {
+        "foto": "fim",
+        "gravuras": []
+      },
+      "nota": "Conteúdo integralmente demonstrativo."
+    }
+  ]
+}

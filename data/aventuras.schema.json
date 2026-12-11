@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jackcaolho.github.io/scrapbook/data/aventuras.schema.json",
+  "title": "Conteúdo do Scrapbook Digital",
+  "type": "object",
+  "required": ["versao", "livro", "aventuras"],
+  "properties": {
+    "versao": { "type": "integer", "minimum": 1 },
+    "livro": {
+      "type": "object",
+      "required": ["titulo", "subtitulo", "volume", "apresentacaoTitulo", "apresentacao", "contracapa"]
+    },
+    "aventuras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "demonstracao", "titulo", "data", "local", "relato", "foto", "composicao"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "demonstracao": { "type": "boolean" },
+          "titulo": { "type": "string", "minLength": 1 },
+          "data": { "type": "string", "format": "date" },
+          "local": { "type": "string", "minLength": 1 },
+          "relato": {
+            "type": "object",
+            "required": ["paginaEsquerda", "paginaDireita"],
+            "properties": {
+              "paginaEsquerda": { "type": "array", "items": { "type": "string" } },
+              "paginaDireita": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "foto": {
+            "type": "object",
+            "required": ["src", "alt", "legenda"],
+            "properties": {
+              "src": { "type": ["string", "null"] },
+              "alt": { "type": "string" },
+              "legenda": { "type": "string" }
+            }
+          },
+          "composicao": {
+            "type": "object",
+            "required": ["foto", "gravuras"],
+            "properties": {
+              "foto": { "enum": ["inicio", "fim"] },
+              "gravuras": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

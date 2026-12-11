@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#302820">
+    <meta name="description" content="Livro digital de aventuras e memórias de Gustavo e Polly.">
+    <title>Scrapbook Digital — título provisório</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#book">Ir para o livro</a>
+
+    <header class="toolbar" aria-label="Controles do livro">
+      <div class="toolbar__identity">
+        <span class="eyebrow">Scrapbook Digital</span>
+        <strong>Nosso diário de aventuras</strong>
+        <span class="demo-flag">conteúdo demonstrativo</span>
+      </div>
+      <div class="toolbar__actions">
+        <button class="button button--quiet" id="open-index" type="button">Índice</button>
+        <button class="button button--quiet" id="print-book" type="button">Imprimir</button>
+      </div>
+    </header>
+
+    <main class="reader" id="reader">
+      <p class="loading" id="loading" role="status">Abrindo o diário…</p>
+      <div class="book-frame" id="book-frame" hidden>
+        <section class="book" id="book" aria-live="polite" aria-label="Livro digital"></section>
+      </div>
+
+      <nav class="pagination" id="pagination" aria-label="Navegação entre páginas" hidden>
+        <button class="button" id="previous" type="button">Anterior</button>
+        <p class="pagination__status" id="page-status" aria-live="polite"></p>
+        <button class="button" id="next" type="button">Próxima</button>
+      </nav>
+    </main>
+
+    <dialog class="index-dialog" id="index-dialog" aria-labelledby="index-title">
+      <div class="index-dialog__header">
+        <div>
+          <span class="eyebrow">Índice</span>
+          <h2 id="index-title">Nossas aventuras</h2>
+        </div>
+        <button class="button button--quiet" id="close-index" type="button">Fechar</button>
+      </div>
+      <ol class="index-list" id="index-list"></ol>
+    </dialog>
+
+    <noscript>
+      <p class="error-message">Este livro precisa de JavaScript para carregar as aventuras.</p>
+    </noscript>
+  </body>
+</html>

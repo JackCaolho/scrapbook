@@ -1,0 +1,13 @@
+{
+  "name": "scrapbook-digital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Livro digital estático de aventuras e memórias.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "node tests/validate-data.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
