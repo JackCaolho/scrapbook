@@ -1,0 +1,39 @@
+# Arquitetura do Scrapbook Digital
+
+## Objetivo
+
+O projeto é um site estático, sem backend e sem dependências externas de execução. Essa escolha reduz manutenção, preserva o conteúdo por longo prazo e permite publicação direta no GitHub Pages sob o caminho `/scrapbook/`.
+
+## Camadas
+
+- `data/aventuras.json` é a única fonte editorial. Cada item representa uma aventura com ID estável e exatamente duas páginas.
+- `js/app.js` valida os campos essenciais, calcula a numeração e cria capa, índice, apresentação, aventuras e contracapa.
+- `css/styles.css` contém a direção artística, a simulação discreta de livro, os modos responsivos e a folha de impressão A4.
+- `index.html` mantém somente a estrutura da aplicação e seus controles acessíveis.
+- `assets/` e `fonts/` guardam recursos locais; não existem URLs absolutas ou CDN.
+
+## Paginação
+
+A capa não recebe número. A abertura seguinte contém o índice à esquerda e a apresentação na página 1 à direita. A primeira aventura ocupa as páginas 2–3; as seguintes recebem 4–5, 6–7 e assim por diante. A numeração é calculada pela ordem do JSON, portanto aventuras já impressas não devem ser reordenadas sem aprovação.
+
+Cada aventura é renderizada como um `article.spread` com duas `section.page`. No desktop as páginas aparecem abertas lado a lado. Em telas estreitas elas ficam empilhadas, mas continuam pertencendo à mesma abertura e à mesma etapa de navegação.
+
+## Caligrafia V2
+
+`fonts/DiarioManuscritoV2.ttf` foi extraída diretamente do `data:` URI do protótipo, sem regeneração ou conversão. A família é carregada por `@font-face` e usa `font-feature-settings: "calt" 1` tanto na tela quanto na impressão.
+
+O protótipo de origem permanece intacto em `prototype/Scrapbook_Digital.html`. Ele não é carregado pela aplicação e existe apenas como referência verificável.
+
+## Impressão
+
+O modo `@media print` usa `@page { size: A4 portrait; margin: 0 }`. Cada `.page` mede 210 × 297 mm e recebe uma quebra após si. Capas e controles de tela não são impressos nesta primeira versão. Fotografias digitais são ocultadas e deixam uma área vazia de 150 × 100 mm, sem sombra ou fita falsa, para colagem posterior.
+
+Margens de encadernação: 25 mm no lado interno e 18 mm no externo. As especificações físicas continuam provisórias até validação com a gráfica.
+
+## Decisões e limites atuais
+
+- Não há editor visual; a inclusão é feita por JSON e arquivos de mídia.
+- A divisão do relato entre página esquerda e direita é editorial, não automática, para evitar overflow imprevisível.
+- Gravuras já fazem parte do contrato de dados, mas a renderização visual será definida somente após existirem exemplos aprovados.
+- A impressão progressiva no verso de folhas com foto colada permanece sem solução e depende de validação da gráfica.
+- O título definitivo e o acabamento final da capa continuam pendentes.
