@@ -251,6 +251,58 @@ button {
   font-size: 0.82em;
 }
 
+.page p.page__quote {
+  padding-inline-start: 0.75em;
+  border-inline-start: 1px solid var(--terracotta);
+  color: var(--terracotta);
+}
+
+.page__engraving {
+  display: block;
+  width: min(34%, 11rem);
+  height: auto;
+  max-height: 5rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+#aventura-001 .page {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.4;
+}
+
+#aventura-001 .page p {
+  margin-bottom: 0.6em;
+}
+
+@media screen {
+  #aventura-001 {
+    container-type: inline-size;
+  }
+
+  #aventura-001 .page {
+    min-height: 70.714cqw;
+    aspect-ratio: auto;
+    overflow: visible;
+    padding-bottom: 5rem;
+  }
+
+  #aventura-001 .page__number {
+    bottom: 1.5rem;
+  }
+
+  #aventura-001 .page__content {
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 48rem) {
+  #aventura-001 .page {
+    min-height: 141.428cqw;
+    padding-bottom: 4rem;
+  }
+}
+
 .demo-stamp {
   display: inline-block;
   margin-bottom: 0.8rem;
@@ -580,6 +632,7 @@ button {
   }
 
   .toolbar,
+  .skip-link,
   .pagination,
   .loading,
   .index-dialog,
@@ -623,6 +676,7 @@ button {
 
   .page--left {
     padding: 20mm 25mm 18mm 18mm;
+    border: 0;
   }
 
   .page--right {
@@ -659,5 +713,23 @@ button {
 
   .page--right .page__number {
     right: 18mm;
+  }
+
+  #aventura-001 .page {
+    font-size: 16pt;
+    line-height: 1.35;
+  }
+
+  #aventura-001 .page h1 {
+    font-size: 26pt;
+  }
+
+  #aventura-001 .page__engraving {
+    width: 45mm;
+    max-height: 21mm;
+  }
+
+  #aventura-001 .photo-slot {
+    border: 0;
   }
 }

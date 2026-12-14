@@ -13,32 +13,38 @@
   },
   "aventuras": [
     {
-      "id": "demonstracao-primeira-composicao",
-      "demonstracao": true,
-      "titulo": "Aventura de demonstração",
-      "data": "2026-01-01",
-      "local": "Local demonstrativo",
-      "resumoIndice": "Exemplo técnico de composição em duas páginas.",
+      "id": "001",
+      "demonstracao": false,
+      "status": "em-revisao",
+      "titulo": "Paranapiacaba",
+      "data": null,
+      "local": "Paranapiacaba — Santo André, SP",
       "relato": {
         "paginaEsquerda": [
-          "Este texto é apenas uma amostra técnica. Ele não descreve uma aventura real, não registra sentimentos reais e será substituído quando os relatos forem fornecidos.",
-          "A composição demonstra como a caligrafia V2, os metadados e a paginação convivem na página esquerda."
+          "Nesse dia, eu e a Polly fomos conhecer Paranapiacaba. Acordamos cedo e saímos de casa com bastante antecedência, mas a CPTM fez questão de quebrar justo nesse dia. Estava com uns 40 minutos de atraso, então acabamos pegando um Uber até a estação da Luz e, por sorte, conseguimos chegar a tempo.",
+          "O trem era daqueles antigos, todo decorado com o tema da Alice no País das Maravilhas. Tinha até os personagens lá dentro, ganhamos algumas lembrancinhas e foi bem divertido.",
+          "Quando chegamos em Paranapiacaba, estava MUITA neblina. Era impressionante como a cidade inteira estava coberta por ela.",
+          "O passeio incluía um tour pela cidade, então passamos o dia conhecendo os museus, aprendendo sobre como as pessoas viviam ali, por que a cidade foi construída naquela região e toda a história da ferrovia. Vimos também várias locomotivas antigas, equipamentos e o maquinário que utilizavam na época. Achei essa parte muito interessante.",
+          "Uma coisa que gostei bastante foi o lugar onde almoçamos. Era uma daquelas casas antigas da vila que transformaram em restaurante. Tinha um self-service e a gente comia ali mesmo, dentro da casa. Era um lugar bem simples, mas muito agradável."
         ],
         "paginaDireita": [
-          "A página direita continua o espaço demonstrativo e reserva uma área para a fotografia física de 10 × 15 cm.",
-          "Novas aventuras entram somente pelo arquivo JSON e por fotografias adicionadas à pasta de ativos."
-        ]
+          "Mesmo com bastante chuva, ainda fomos fazer uma trilhazinha para conhecer o local onde ficava o maquinário que puxava os trens.",
+          "Estávamos de capa de chuva, a Polly já estava morrendo de sono e, do nada, ela me solta:",
+          "— Mano, maior do que a minha preguiça, só a minha curiosidade mesmo.",
+          "Eu ri muito! A única coisa que ainda estava movendo ela naquele momento era a curiosidade de ver o que tinha lá.",
+          "No final do dia, voltamos de trem também. Apesar do problema com a CPTM logo de manhã e de toda a chuva, conseguimos aproveitar bastante o passeio. Foi um dia muito gostoso!"
+        ],
+        "destaque": "— Mano, maior do que a minha preguiça, só a minha curiosidade mesmo."
       },
       "foto": {
         "src": null,
         "alt": "",
-        "legenda": "Espaço demonstrativo — nenhuma fotografia real publicada."
+        "legenda": ""
       },
       "composicao": {
         "foto": "fim",
-        "gravuras": []
-      },
-      "nota": "Conteúdo integralmente demonstrativo."
+        "gravuras": ["assets/gravuras/001-locomotiva.png"]
+      }
     }
   ]
 }

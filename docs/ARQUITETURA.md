@@ -34,6 +34,6 @@ Margens de encadernação: 25 mm no lado interno e 18 mm no externo. As especifi
 
 - Não há editor visual; a inclusão é feita por JSON e arquivos de mídia.
 - A divisão do relato entre página esquerda e direita é editorial, não automática, para evitar overflow imprevisível.
-- Gravuras já fazem parte do contrato de dados, mas a renderização visual será definida somente após existirem exemplos aprovados.
+- Gravuras opcionais são renderizadas ao fim da página esquerda. A composição de cada abertura deve ser conferida com seu texto e suas imagens.
 - A impressão progressiva no verso de folhas com foto colada permanece sem solução e depende de validação da gráfica.
 - O título definitivo e o acabamento final da capa continuam pendentes.

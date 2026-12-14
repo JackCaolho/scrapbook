@@ -8,23 +8,36 @@ const data = JSON.parse(await readFile(path.join(root, "data", "aventuras.json")
 
 assert.equal(data.versao, 1, "A versão inicial do contrato deve ser 1.");
 assert.ok(Array.isArray(data.aventuras), "aventuras deve ser uma lista.");
-assert.ok(data.aventuras.length > 0, "A versão inicial deve manter ao menos a demonstração.");
 
 const ids = new Set();
 for (const adventure of data.aventuras) {
   assert.match(adventure.id, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, `ID inválido: ${adventure.id}`);
   assert.ok(!ids.has(adventure.id), `ID duplicado: ${adventure.id}`);
   ids.add(adventure.id);
-  assert.match(adventure.data, /^\d{4}-\d{2}-\d{2}$/, `Data inválida em ${adventure.id}`);
-  assert.equal(Number.isNaN(Date.parse(`${adventure.data}T00:00:00Z`)), false, `Data inexistente em ${adventure.id}`);
+  const draft = adventure.status === "em-revisao";
+  if (!draft || adventure.data !== null) {
+    assert.match(adventure.data, /^\d{4}-\d{2}-\d{2}$/, `Data inválida em ${adventure.id}`);
+    const date = new Date(`${adventure.data}T00:00:00Z`);
+    assert.ok(!Number.isNaN(date.valueOf()) && date.toISOString().startsWith(adventure.data), `Data inexistente em ${adventure.id}`);
+  }
   assert.equal(typeof adventure.demonstracao, "boolean", `Marcação demonstracao ausente em ${adventure.id}`);
   assert.ok(Array.isArray(adventure.relato?.paginaEsquerda), `Página esquerda ausente em ${adventure.id}`);
   assert.ok(Array.isArray(adventure.relato?.paginaDireita), `Página direita ausente em ${adventure.id}`);
   assert.ok(["inicio", "fim"].includes(adventure.composicao?.foto), `Composição inválida em ${adventure.id}`);
   assert.ok(Object.hasOwn(adventure.foto ?? {}, "src"), `Foto ausente em ${adventure.id}`);
 
-  if (!adventure.demonstracao) {
+  if (!adventure.demonstracao && !draft) {
     assert.ok(adventure.foto.src, `A aventura real ${adventure.id} precisa de fotografia.`);
+  }
+
+  const { paginaEsquerda, paginaDireita, destaque } = adventure.relato;
+  if (destaque !== undefined) {
+    assert.equal([...paginaEsquerda, ...paginaDireita].filter((text) => text === destaque).length, 1);
+  }
+
+  for (const engraving of adventure.composicao.gravuras ?? []) {
+    assert.match(engraving, /^assets\/gravuras\/[a-z0-9-]+\.(png|webp|jpe?g)$/);
+    await access(path.join(root, engraving));
   }
 
   if (adventure.foto.src) {

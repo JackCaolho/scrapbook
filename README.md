@@ -2,7 +2,7 @@
 
 Livro digital estático para preservar as aventuras e memórias de Gustavo e Polly. A experiência mantém a direção artística aprovada de diário afetivo artesanal e usa a caligrafia personalizada V2 fornecida pelo proprietário.
 
-> O conteúdo atual é exclusivamente demonstrativo. Nenhum relato, data ou fotografia real foi publicado.
+> A composição da primeira aventura, Paranapiacaba, está em revisão. A data e a fotografia estão pendentes.
 
 ## Executar localmente
 

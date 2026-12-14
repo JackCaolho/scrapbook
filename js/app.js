@@ -13,6 +13,7 @@ const elements = {
   openIndex: document.querySelector("#open-index"),
   closeIndex: document.querySelector("#close-index"),
   printBook: document.querySelector("#print-book"),
+  contentStatus: document.querySelector("#content-status"),
 };
 
 const state = {
@@ -47,11 +48,13 @@ function validateData(data) {
     ids.add(adventure.id);
     assert(adventure.demonstracao === true || adventure.demonstracao === false, `${label}: informe demonstracao.`);
     assert(typeof adventure.titulo === "string" && adventure.titulo.trim(), `${label}: título ausente.`);
-    assert(/^\d{4}-\d{2}-\d{2}$/.test(adventure.data), `${label}: data deve usar AAAA-MM-DD.`);
+    const draft = adventure.status === "em-revisao";
+    assert((draft && adventure.data === null) || /^\d{4}-\d{2}-\d{2}$/.test(adventure.data), `${label}: data deve usar AAAA-MM-DD.`);
     assert(typeof adventure.local === "string" && adventure.local.trim(), `${label}: local ausente.`);
     assert(adventure.relato && Array.isArray(adventure.relato.paginaEsquerda), `${label}: página esquerda ausente.`);
     assert(adventure.relato && Array.isArray(adventure.relato.paginaDireita), `${label}: página direita ausente.`);
     assert(adventure.foto && Object.hasOwn(adventure.foto, "src"), `${label}: referência de foto ausente.`);
+    assert(adventure.foto.src || adventure.demonstracao || draft, `${label}: fotografia obrigatória.`);
     assert(["inicio", "fim"].includes(adventure.composicao?.foto), `${label}: composição de foto inválida.`);
   });
 }
@@ -88,8 +91,16 @@ function createPage(side, number) {
   return { page, content };
 }
 
-function appendParagraphs(container, paragraphs) {
-  paragraphs.forEach((paragraph) => container.append(createElement("p", "", paragraph)));
+function adventurePageRange(index) {
+  const first = index * 2 + 2;
+  return [first, first + 1].map((number) => String(number).padStart(2, "0"));
+}
+
+function appendParagraphs(container, paragraphs, highlight) {
+  paragraphs.forEach((paragraph) => {
+    const className = paragraph === highlight ? "page__quote" : "";
+    container.append(createElement("p", className, paragraph));
+  });
 }
 
 function createIntroSpread(book, adventures) {
@@ -103,7 +114,7 @@ function createIntroSpread(book, adventures) {
   adventures.forEach((adventure, index) => {
     const item = createElement("li");
     item.append(
-      createElement("span", "", `${index * 2 + 2}–${index * 2 + 3}`),
+      createElement("span", "", adventurePageRange(index).join("–")),
       createElement("span", "", adventure.titulo),
     );
     list.append(item);
@@ -115,7 +126,9 @@ function createIntroSpread(book, adventures) {
     createElement("h2", "", book.apresentacaoTitulo),
   );
   appendParagraphs(right.content, book.apresentacao);
-  right.content.append(createElement("p", "page__note", "O conteúdo desta versão é demonstrativo e será substituído pelos relatos reais do casal."));
+  if (adventures.length && adventures.every((adventure) => adventure.demonstracao)) {
+    right.content.append(createElement("p", "page__note", "O conteúdo desta versão é demonstrativo e será substituído pelos relatos reais do casal."));
+  }
 
   spread.append(left.page, right.page);
   return spread;
@@ -133,7 +146,7 @@ function createPhoto(photo, isDemo) {
   } else {
     const placeholder = createElement("div", "photo-slot__placeholder");
     placeholder.append(
-      createElement("span", "", isDemo ? "Fotografia demonstrativa não fornecida\nEspaço físico: 10 × 15 cm" : "Fotografia ainda não fornecida\nEspaço físico: 10 × 15 cm"),
+      createElement("span", "", isDemo ? "Fotografia demonstrativa\n10 × 15 cm" : "Fotografia · 10 × 15 cm"),
     );
     placeholder.firstChild.style.whiteSpace = "pre-line";
     figure.append(placeholder);
@@ -143,24 +156,33 @@ function createPhoto(photo, isDemo) {
 }
 
 function createAdventureSpread(adventure, index) {
-  const firstPage = index * 2 + 2;
+  const [firstPage, secondPage] = adventurePageRange(index);
   const spread = createElement("article", "spread spread--pages");
   spread.id = `aventura-${adventure.id}`;
   spread.dataset.label = adventure.titulo;
   const left = createPage("left", firstPage);
-  const right = createPage("right", firstPage + 1);
+  const right = createPage("right", secondPage);
 
   if (adventure.demonstracao) left.content.append(createElement("span", "demo-stamp", "Aventura demonstrativa"));
   const meta = createElement("div", "page__meta");
-  meta.append(createElement("span", "", formatDate(adventure.data)), createElement("span", "", adventure.local));
+  meta.append(
+    createElement("span", "page__date", adventure.data === null ? "Data a confirmar" : formatDate(adventure.data)),
+    createElement("span", "", adventure.local),
+  );
   left.content.append(meta, createElement("h1", "", adventure.titulo));
 
   if (adventure.composicao.foto === "inicio") left.content.append(createPhoto(adventure.foto, adventure.demonstracao));
-  appendParagraphs(left.content, adventure.relato.paginaEsquerda);
-  appendParagraphs(right.content, adventure.relato.paginaDireita);
+  appendParagraphs(left.content, adventure.relato.paginaEsquerda, adventure.relato.destaque);
+  appendParagraphs(right.content, adventure.relato.paginaDireita, adventure.relato.destaque);
   if (adventure.composicao.foto === "fim") right.content.append(createPhoto(adventure.foto, adventure.demonstracao));
 
   if (adventure.nota) right.content.append(createElement("p", "page__note", adventure.nota));
+  for (const engraving of adventure.composicao.gravuras ?? []) {
+    const image = createElement("img", "page__engraving");
+    image.src = engraving;
+    image.alt = "";
+    left.content.append(image);
+  }
   spread.append(left.page, right.page);
   return spread;
 }
@@ -183,7 +205,7 @@ function renderIndex(adventures) {
     const button = createElement("button");
     button.type = "button";
     button.append(
-      createElement("span", "index-list__pages", `${index * 2 + 2}–${index * 2 + 3}`),
+      createElement("span", "index-list__pages", adventurePageRange(index).join("–")),
       createElement("span", "", adventure.titulo),
     );
     button.addEventListener("click", () => {
@@ -219,6 +241,10 @@ function showSpread(index, animate = true) {
 }
 
 function renderBook(data) {
+  const isDemo = data.aventuras.length && data.aventuras.every((adventure) => adventure.demonstracao);
+  const inReview = data.aventuras.some((adventure) => adventure.status === "em-revisao");
+  elements.contentStatus.textContent = isDemo ? "conteúdo demonstrativo" : inReview ? "composição em revisão" : "";
+  elements.contentStatus.hidden = !elements.contentStatus.textContent;
   const spreads = [
     createCover(data.livro),
     createIntroSpread(data.livro, data.aventuras),

@@ -1,3 +1,3 @@
 # Gravuras
 
-Área reservada para mapas, bilhetes digitalizados e gravuras opcionais aprovadas. A primeira versão mantém o campo `composicao.gravuras` no JSON, mas não renderiza esses itens até que existam exemplos e regras visuais validadas.
+Mapas, bilhetes digitalizados e gravuras opcionais. Os caminhos em `composicao.gravuras` acrescentam pequenas imagens ao fim da página esquerda. Revise o espaço disponível na tela e na impressão antes de aprovar a composição.

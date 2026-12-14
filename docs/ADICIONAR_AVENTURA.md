@@ -45,6 +45,8 @@ Edite `data/aventuras.json` e adicione o novo objeto **no fim** de `aventuras`. 
 
 Use `"inicio"` para colocar a foto na página esquerda ou `"fim"` para colocá-la na página direita. O relato deve ser dividido editorialmente entre as duas listas; o motor nunca inventa ou resume texto.
 
+Para uma composição em revisão, use `"status": "em-revisao"`. Nesse estado, `data` e `foto.src` podem ser `null` enquanto os elementos estiverem pendentes. Remova o status ao concluir a revisão e preencher os campos. Para destacar uma fala com a mesma caligrafia, copie o parágrafo integral para `relato.destaque`.
+
 ## 3. Valide
 
 Execute:

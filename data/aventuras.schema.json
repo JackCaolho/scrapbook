@@ -19,14 +19,16 @@
           "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "demonstracao": { "type": "boolean" },
           "titulo": { "type": "string", "minLength": 1 },
-          "data": { "type": "string", "format": "date" },
+          "status": { "const": "em-revisao" },
+          "data": { "type": ["string", "null"], "format": "date" },
           "local": { "type": "string", "minLength": 1 },
           "relato": {
             "type": "object",
             "required": ["paginaEsquerda", "paginaDireita"],
             "properties": {
               "paginaEsquerda": { "type": "array", "items": { "type": "string" } },
-              "paginaDireita": { "type": "array", "items": { "type": "string" } }
+              "paginaDireita": { "type": "array", "items": { "type": "string" } },
+              "destaque": { "type": "string" }
             }
           },
           "foto": {
@@ -46,7 +48,22 @@
               "gravuras": { "type": "array", "items": { "type": "string" } }
             }
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": { "not": { "required": ["status"] } },
+            "then": { "properties": { "data": { "type": "string" } } }
+          },
+          {
+            "if": {
+              "properties": { "demonstracao": { "const": false } },
+              "not": { "required": ["status"] }
+            },
+            "then": {
+              "properties": { "foto": { "properties": { "src": { "type": "string", "minLength": 1 } } } }
+            }
+          }
+        ]
       }
     }
   }
