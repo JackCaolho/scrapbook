@@ -20,7 +20,7 @@ Cada aventura é renderizada como um `article.spread` com duas `section.page`. N
 
 ## Caligrafia V2
 
-`fonts/DiarioManuscritoV2.ttf` foi extraída diretamente do `data:` URI do protótipo, sem regeneração ou conversão. A família é carregada por `@font-face` e usa `font-feature-settings: "calt" 1` tanto na tela quanto na impressão.
+`fonts/DiarioManuscritoV2.ttf` guarda a fonte original extraída do protótipo. O site carrega `fonts/DiarioManuscritoV2-ft.ttf`, com um retoque apenas no desenho de **f** e **t** minúsculos e de suas variantes. As larguras e as regras de alternância `calt` seguem as da fonte original. O script `scripts/retocar-caligrafia.py` reproduz o retoque com FontTools.
 
 O protótipo de origem permanece intacto em `prototype/Scrapbook_Digital.html`. Ele não é carregado pela aplicação e existe apenas como referência verificável.
 

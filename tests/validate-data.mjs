@@ -74,4 +74,40 @@ const fontTableText = extractedFont.toString("latin1");
 assert.ok(fontTableText.includes("GSUB"), "A tabela OpenType GSUB não foi preservada.");
 assert.ok(fontTableText.includes("calt"), "A alternância contextual calt não foi preservada.");
 
+function fontTables(font) {
+  const tables = new Map();
+  for (let index = 0; index < font.readUInt16BE(4); index++) {
+    const record = 12 + index * 16;
+    const tag = font.toString("ascii", record, record + 4);
+    const offset = font.readUInt32BE(record + 8);
+    const length = font.readUInt32BE(record + 12);
+    tables.set(tag, font.subarray(offset, offset + length));
+  }
+  return tables;
+}
+
+function glyphBytes(tables, index) {
+  const coordinates = tables.get("loca");
+  const longOffsets = tables.get("head").readInt16BE(50) === 1;
+  const offset = (id) => longOffsets ? coordinates.readUInt32BE(id * 4) : coordinates.readUInt16BE(id * 2) * 2;
+  return tables.get("glyf").subarray(offset(index), offset(index + 1));
+}
+
+const revisedFont = await readFile(path.join(root, "fonts", "DiarioManuscritoV2-ft.ttf"));
+const originals = fontTables(extractedFont);
+const revised = fontTables(revisedFont);
+assert.deepEqual([...revised.keys()], [...originals.keys()]);
+for (const [tag, table] of originals) {
+  // head includes the file checksum, and loca stores the offsets into the outlines.
+  if (!["glyf", "head", "loca"].includes(tag)) {
+    assert.ok(table.equals(revised.get(tag)), `Tabela ${tag} da fonte foi alterada.`);
+  }
+}
+const updatedGlyphs = [];
+for (let index = 0; index < originals.get("maxp").readUInt16BE(4); index++) {
+  if (!glyphBytes(originals, index).equals(glyphBytes(revised, index))) updatedGlyphs.push(index);
+}
+// These are f, t, and their respective organic1 and organic2 shapes in the archived V2.
+assert.deepEqual(updatedGlyphs, [51, 65, 193, 207, 298, 312], "A revisão deve alterar apenas f e t minúsculos.");
+
 console.log(`Validação concluída: ${data.aventuras.length} aventura(s), ${data.aventuras.length * 2} páginas de aventura.`);
