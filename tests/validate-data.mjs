@@ -43,6 +43,15 @@ for (const adventure of data.aventuras) {
     await access(path.join(root, engraving));
   }
 
+  for (const sketch of adventure.composicao?.rabiscos ?? []) {
+    assert.match(sketch.src, /^assets\/gravuras\/[a-z0-9-]+\.(png|webp)$/);
+    assert.ok(["esquerda", "direita"].includes(sketch.pagina));
+    assert.ok(["esquerda", "centro", "direita"].includes(sketch.alinhamento));
+    const paragraphs = sketch.pagina === "esquerda" ? paginaEsquerda : paginaDireita;
+    assert.ok(Number.isInteger(sketch.apos) && sketch.apos >= 0 && sketch.apos <= paragraphs.length);
+    await access(path.join(root, sketch.src));
+  }
+
   if (adventure.foto?.src) {
     assert.ok(!path.isAbsolute(adventure.foto.src), `Use caminho relativo em ${adventure.id}`);
     await access(path.join(root, adventure.foto.src));

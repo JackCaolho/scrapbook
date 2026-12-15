@@ -1,3 +1,17 @@
 # Gravuras
 
 Mapas, bilhetes digitalizados e gravuras opcionais. Os caminhos em `composicao.gravuras` acrescentam pequenas imagens ao fim da página esquerda. Revise o espaço disponível na tela e na impressão antes de aprovar a composição.
+
+Use `composicao.rabiscos` para encaixar anotações visuais entre os parágrafos. Cada item indica o arquivo (`src`), a `pagina`, o número do parágrafo anterior (`apos`, começando em 1) e o `alinhamento`. Use `apos: 0` para colocar o desenho antes do primeiro parágrafo.
+
+## Rabiscos dos registros 001–005
+
+Os cinco desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
+
+> Use case: illustration-story. A tiny personal travel diary margin doodle, drawn from memory with a worn dark sepia graphite pencil in about 15 seconds by a non-artist. Genuine transparent background, zero paper pixels. Very few uneven strokes, some doubled over, some open and faint, slight pressure changes; naïve asymmetry, very simple and intimate. One loose object group, centered and tightly framed, wide horizontal composition. No writing, text, border, scenery, polished cleanup, shading, engraving, fine crosshatching, icon geometry, black fill or realistic detail. Readable at 25–35 mm wide.
+
+- `001-trem-rabisco.png`: a little old steam train with two wonky wheels, two quick rail lines and a loose spiral of smoke.
+- `002-toca-rabisco.png`: two crooked rabbit ears poking out of an oval burrow beside a simple tilted pocket watch with just two hands, no numbers.
+- `003-samba-rabisco.png`: a little tilted cavaquinho next to two loosely penciled music notes and a few tiny brick marks.
+- `004-quadros-rabisco.png`: two uneven old picture frames, containing only a couple of pencil marks hinting at portraits, with three small tally marks off to the side.
+- `005-cofre-rabisco.png`: a crooked circle suggesting a big vault door, a simple three-spoke turning handle and a loose little key beside it.

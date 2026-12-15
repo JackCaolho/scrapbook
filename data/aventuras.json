@@ -43,7 +43,9 @@
       },
       "composicao": {
         "foto": "fim",
-        "gravuras": ["assets/gravuras/001-locomotiva.png"]
+        "rabiscos": [
+          { "src": "assets/gravuras/001-trem-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita" }
+        ]
       }
     },
     {
@@ -61,6 +63,11 @@
           "Uma das partes que mais gostei foi uma sala inteira de espelhos. O chão era de espelho, o teto também, e dava aquela sensação de que você estava dentro de um espelho. Achei muito da hora!",
           "Tinha também uma parte em que você entrava na toca do coelho. A Polly teve a ideia de fazer um vídeo comigo entrando nas tocas. Eu colocava a cabeça para fora de uma, abaixava e depois aparecia em outra. A gente ficou brincando de fazer isso e eu achei muito engraçada a ideia que ela teve.",
           "Foi uma exposição bem divertida, principalmente porque tinha bastante coisa para a gente interagir e brincar junto."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/002-toca-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "centro" }
         ]
       }
     },
@@ -82,6 +89,11 @@
           "Depois de tanto tentar tomar uma cervejinha, acabei desistindo e não tomei nada alcoólico no almoço.",
           "Mas, tirando isso, gostei bastante do lugar. É aquele tipo de restaurante em que dá vontade de ficar sentado de boa, comendo, conversando e ouvindo um sambinha."
         ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/003-samba-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "direita" }
+        ]
       }
     },
     {
@@ -100,6 +112,11 @@
         ],
         "paginaDireita": [
           "O legal dessa exposição é que a gente já tinha feito esse mesmo passeio muito tempo atrás, quando ainda estávamos nos conhecendo. Foi um dos primeiros rolês que demos juntos, então foi bem legal voltar lá depois de tanto tempo."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/004-quadros-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "centro" }
         ]
       }
     },
@@ -121,6 +138,11 @@
           "Também tinha um casal sentado na nossa frente e a gente começou a tentar adivinhar a história deles. Nossa teoria era de que estavam no primeiro encontro e que tinha dado muito errado, porque os dois estavam olhando com uma cara de cu um para o outro. A gente ficou naquela de: nossa, ainda bem que não somos eles!",
           "A Polly pediu uma caipirinha, como ela sempre gosta de pedir nos lugares, e eu pedi um gin tônica. O meu estava bem forte!",
           "Não ficamos muito tempo lá, até porque não tem muita coisa para fazer além de sentar e tomar uns drinks, mas achei muito legal a temática do lugar. Principalmente por ser um cofre de verdade, que já foi utilizado pelo banco algum dia."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/005-cofre-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda" }
         ]
       }
     }

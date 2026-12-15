@@ -6,6 +6,7 @@ Projeto pessoal de Gustavo e Polly: diário de aventuras para preservar memória
 - Paleta: marfim #F1E7D2, pergaminho #D7C3A3, tinta #302820, oliva #68715A, terracota #885447. Capa com aparência de livro artesanal, couro ou tecido; título definitivo pendente.
 - Usar a caligrafia personalizada V2 fornecida pelo proprietário, sem substituí-la silenciosamente. Alternância OpenType calt, variações sutis de letras; preservar legibilidade. Variações digitais não equivalem a novas amostras manuscritas. Verificar caracteres, acentos, números e alternância no navegador e na impressão.
 - Quando houver foto, simular fotografia colada com discrição na versão digital. Na impressão, deixar o espaço da foto física vazio, sem sombras ou fitas falsas.
+- Prefira pequenos rabiscos de lápis, de traço solto, junto aos trechos que os inspiraram. Use textura discreta de papel na tela, mantendo a leitura confortável e a impressão limpa.
 
 ## Organização dos registros
 - A unidade é o local visitado. Use como título o nome do local, estabelecimento, exposição ou atração.

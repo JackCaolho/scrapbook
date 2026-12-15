@@ -45,7 +45,20 @@
             "type": "object",
             "properties": {
               "foto": { "enum": ["inicio", "fim"] },
-              "gravuras": { "type": "array", "items": { "type": "string" } }
+              "gravuras": { "type": "array", "items": { "type": "string" } },
+              "rabiscos": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["src", "pagina", "apos", "alinhamento"],
+                  "properties": {
+                    "src": { "type": "string", "pattern": "^assets/gravuras/[a-z0-9-]+\\.(png|webp)$" },
+                    "pagina": { "enum": ["esquerda", "direita"] },
+                    "apos": { "type": "integer", "minimum": 0 },
+                    "alinhamento": { "enum": ["esquerda", "centro", "direita"] }
+                  }
+                }
+              }
             }
           }
         },

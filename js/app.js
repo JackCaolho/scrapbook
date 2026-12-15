@@ -101,10 +101,21 @@ function adventurePageRange(index) {
   return [first, first + 1].map((number) => String(number).padStart(2, "0"));
 }
 
-function appendParagraphs(container, paragraphs, highlight) {
-  paragraphs.forEach((paragraph) => {
+function appendParagraphs(container, paragraphs, highlight, sketches = []) {
+  function appendSketches(position) {
+    for (const sketch of sketches.filter(({ apos }) => apos === position)) {
+      const image = createElement("img", `page__sketch page__sketch--${sketch.alinhamento}`);
+      image.src = sketch.src;
+      image.alt = "";
+      container.append(image);
+    }
+  }
+
+  appendSketches(0);
+  paragraphs.forEach((paragraph, index) => {
     const className = paragraph === highlight ? "page__quote" : "";
     container.append(createElement("p", className, paragraph));
+    appendSketches(index + 1);
   });
 }
 
@@ -164,6 +175,7 @@ function createAdventureSpread(adventure, index, date) {
   const [firstPage, secondPage] = adventurePageRange(index);
   const spread = createElement("article", "spread spread--pages");
   spread.id = `aventura-${adventure.id}`;
+  spread.classList.add("spread--diario");
   if (!adventure.foto) spread.classList.add("spread--sem-foto");
   spread.dataset.label = adventure.titulo;
   const left = createPage("left", firstPage);
@@ -178,8 +190,11 @@ function createAdventureSpread(adventure, index, date) {
   left.content.append(meta, createElement("h1", "", adventure.titulo));
 
   if (adventure.composicao?.foto === "inicio") left.content.append(createPhoto(adventure.foto, adventure.demonstracao));
-  appendParagraphs(left.content, adventure.relato.paginaEsquerda, adventure.relato.destaque);
-  appendParagraphs(right.content, adventure.relato.paginaDireita, adventure.relato.destaque);
+  const sketches = adventure.composicao?.rabiscos ?? [];
+  appendParagraphs(left.content, adventure.relato.paginaEsquerda, adventure.relato.destaque,
+    sketches.filter(({ pagina }) => pagina === "esquerda"));
+  appendParagraphs(right.content, adventure.relato.paginaDireita, adventure.relato.destaque,
+    sketches.filter(({ pagina }) => pagina === "direita"));
   if (adventure.composicao?.foto === "fim") right.content.append(createPhoto(adventure.foto, adventure.demonstracao));
 
   if (adventure.nota) right.content.append(createElement("p", "page__note", adventure.nota));
