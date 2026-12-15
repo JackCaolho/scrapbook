@@ -67,7 +67,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/002-toca-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "centro" }
+          { "src": "assets/gravuras/002-toca-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "esquerda" }
         ]
       }
     },
@@ -116,7 +116,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/004-quadros-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "centro" }
+          { "src": "assets/gravuras/004-quadros-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
         ]
       }
     },

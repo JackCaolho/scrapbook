@@ -4,6 +4,8 @@ Mapas, bilhetes digitalizados e gravuras opcionais. Os caminhos em `composicao.g
 
 Use `composicao.rabiscos` para encaixar anotações visuais entre os parágrafos. Cada item indica o arquivo (`src`), a `pagina`, o número do parágrafo anterior (`apos`, começando em 1) e o `alinhamento`. Use `apos: 0` para colocar o desenho antes do primeiro parágrafo.
 
+Prefira `esquerda` ou `direita` para o texto contornar o rabisco. Reserve `centro` para quando o desenho precisar de uma pausa entre os parágrafos.
+
 ## Rabiscos dos registros 001–005
 
 Os cinco desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
