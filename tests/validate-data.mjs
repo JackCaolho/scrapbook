@@ -43,7 +43,14 @@ for (const adventure of data.aventuras) {
     await access(path.join(root, engraving));
   }
 
-  for (const sketch of adventure.composicao?.rabiscos ?? []) {
+  const sketches = adventure.composicao?.rabiscos ?? [];
+  if (!adventure.demonstracao) {
+    assert.ok(sketches.some(({ pagina, apos, alinhamento }) => {
+      const paragraphs = pagina === "esquerda" ? paginaEsquerda : paginaDireita;
+      return ["esquerda", "direita"].includes(alinhamento) && apos < paragraphs.length;
+    }), `O registro ${adventure.id} precisa de um rabisco com texto ao lado.`);
+  }
+  for (const sketch of sketches) {
     assert.match(sketch.src, /^assets\/gravuras\/[a-z0-9-]+\.(png|webp)$/);
     assert.ok(["esquerda", "direita"].includes(sketch.pagina));
     assert.ok(["esquerda", "centro", "direita"].includes(sketch.alinhamento));

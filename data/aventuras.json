@@ -163,6 +163,11 @@
           "Na saída da exposição, fomos almoçar em um lugarzinho bem do estilo que eu e a Polly gostamos. Era daqueles restaurantes que parecem uma casa mesmo, com vários cômodos, um ambiente bem caseiro e aquela comida de verdade, com cara de comida de casa.",
           "A gente gostou bastante desse passeio. Foi um dia bem agradável."
         ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/006-vagao-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "direita" }
+        ]
       }
     },
     {
@@ -188,6 +193,11 @@
           "Gostei muito do show, do começo ao fim. Para alguém que não gosta de ir a shows, esse me surpreendeu bastante."
         ],
         "destaque": "— Nossa, por que você não pergunta se a Ana veio ver o show do Jão?"
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/007-camisetas-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
+        ]
       }
     }
   ]
