@@ -145,6 +145,25 @@
           { "src": "assets/gravuras/005-cofre-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda" }
         ]
       }
+    },
+    {
+      "id": "006",
+      "demonstracao": false,
+      "titulo": "Exposição Tarsila do Amaral",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos conhecer uma exposição da Tarsila do Amaral. A exposição contava toda a trajetória dela, desde a infância no interior até a construção daquele estilo de pintura tão característico dela.",
+          "Achei interessante conhecer esse processo, porque ela não começou pintando daquele jeito que a gente conhece. Ela passou por várias escolas de desenho na França, conheceu diferentes técnicas e foi desenvolvendo seu próprio estilo. A exposição mostrava os quadros de diferentes momentos da vida dela, então dava para perceber bem essa evolução.",
+          "Uma das partes mais legais era um ambiente em que você literalmente entrava dentro do universo do Abaporu, aquele quadro famoso dos pés enormes. Tinham recriado todo um cenário inspirado na pintura. A gente gosta bastante dessas exposições em que dá para entrar nas obras e interagir com elas."
+        ],
+        "paginaDireita": [
+          "Outra parte que achei muito legal era um ambiente que simulava um vagão de trem, com cadeiras e mesas. Tinha vários botõezinhos que você apertava para ouvir relatos sobre os países por onde ela passou, como Rússia, Uruguai e França. Era como se a própria Tarsila estivesse contando como foi viver nesses lugares e como essas experiências influenciaram suas obras.",
+          "Na saída da exposição, fomos almoçar em um lugarzinho bem do estilo que eu e a Polly gostamos. Era daqueles restaurantes que parecem uma casa mesmo, com vários cômodos, um ambiente bem caseiro e aquela comida de verdade, com cara de comida de casa.",
+          "A gente gostou bastante desse passeio. Foi um dia bem agradável."
+        ]
+      }
     }
   ]
 }
