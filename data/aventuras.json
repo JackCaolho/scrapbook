@@ -199,6 +199,32 @@
           { "src": "assets/gravuras/007-camisetas-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
         ]
       }
+    },
+    {
+      "id": "008",
+      "demonstracao": false,
+      "titulo": "Parque Ibirapuera",
+      "data": null,
+      "local": "São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, fizemos um rolê um pouco diferente. Fomos eu, a Polly, o Felipe, minha mãe, meu irmão e a Gaia passar a tarde no parque.",
+          "A ideia inicial era ir ao Parque do Tietê, andar de bicicleta, passear e passar um tempinho por lá. Só que, quando chegamos, descobrimos que o parque não aceitava a entrada de cachorros. E a Gaia já estava com a gente!",
+          "Na hora fiquei pensando: meu Deus do céu, e agora, o que a gente faz?"
+        ],
+        "paginaDireita": [
+          "Acabamos mudando os planos e fomos para o Ibirapuera. No fim, foi bem legal. Demos uma volta pelo parque, estava um clima bem agradável e a Gaia conseguiu se cansar bastante.",
+          "Ainda encontrei por lá um geladinho que sempre peço pelo iFood aqui em casa. Gostei de ter encontrado ele lá.",
+          "Uma coisa completamente aleatória desse dia foi que, quando estacionamos o carro, paramos bem em frente à sede do Partido Liberal, o PL.",
+          "Apesar de não ter dado certo o nosso plano inicial, acabou sendo uma tarde bem gostosa com todo mundo."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/008-patinha-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
+          { "src": "assets/gravuras/008-trajeto-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+        ]
+      }
     }
   ]
 }

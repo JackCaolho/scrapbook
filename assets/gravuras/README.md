@@ -26,3 +26,12 @@ Os dois desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
 
 - `006-vagao-rabisco.png`: one vintage railway passenger carriage in side view, with a few square windows and two simple wheels. Just the carriage, without an engine or chimney.
 - `007-camisetas-rabisco.png`: two matching short-sleeved concert T-shirts next to each other, slightly overlapping. Each has the same tiny abstract star on the chest, a simple generic mark with no text.
+
+## Rabiscos do registro 008
+
+Os dois desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
+
+> Use case: illustration-story. A tiny personal scrapbook margin doodle in worn dark sepia graphite. A few loose, hand-drawn, uneven strokes, lightly doubled with subtle pressure changes. Genuine transparent alpha, no paper pixels, no haze. Tight framing, readable at 26 mm wide, minimal empty padding. No photorealism, heavy shading, logos, frame, landscape backdrop or extra objects.
+
+- `008-patinha-rabisco.png` · one little dog paw print representing a beloved dog, drawn with a single irregular contour around the big pad and four rounded toes. No words or other symbols.
+- `008-trajeto-rabisco.png` · a small wooden park signpost with two opposing arrow boards beside a little winding footpath and two very simple uneven trees. The upper board reads exactly “Tietê” and the lower board reads exactly “Ibirapuera”, in small pencil lettering. No other text. Keep the arrows and lettering clear at small size.
