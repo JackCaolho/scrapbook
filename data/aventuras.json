@@ -164,6 +164,31 @@
           "A gente gostou bastante desse passeio. Foi um dia bem agradável."
         ]
       }
+    },
+    {
+      "id": "007",
+      "demonstracao": false,
+      "titulo": "Show do Jão",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos ao show do Jão. Ela comprou os ingressos e eu resolvi fazer um convitezinho diferente para ela.",
+          "Peguei vários trechos de músicas do Jão que eu gosto e que a gente escuta bastante no carro e fui encaixando na escrita de uma cartinha.",
+          "Eu não sou muito fã de shows. É muito barulho, muita gente acumulada, não é um tipo de rolê que eu normalmente curto. Mas tem uma música do Jão que fala: “Se for com você, eu vou”. E foi justamente essa a ideia da carta. Usei várias referências das músicas para falar que amava muito ela e que, se fosse com ela, eu iria sim ao show.",
+          "Ainda comprei duas camisetas iguais do Jão para a gente ir combinando.",
+          "E, apesar de não gostar muito de shows, gostei demais desse! Era um show 360°, com uma energia muito boa. O cara deu o sangue naquele palco."
+        ],
+        "paginaDireita": [
+          "O show tinha toda uma pegada poética, com uma personagem que representava a morte. Em vários momentos, ela aparecia e fazia uns monólogos falando sobre a vida, a morte e tudo mais. Essas cenas faziam parte do próprio show e achei muito da hora como tudo foi construído.",
+          "Tinha também uma parte do palco que a gente achava que era só um adereço, mas que, na verdade, era uma espécie de espelho d'água. Em determinado momento, vários dançarinos subiram no palco e começaram a dançar na água. A gente nem imaginava que aquilo fazia parte da apresentação.",
+          "Uma coisa muito aleatória que aconteceu nesse dia foi que, do absoluto nada, a Polly virou para mim e falou:",
+          "— Nossa, por que você não pergunta se a Ana veio ver o show do Jão?",
+          "Fiquei sem entender de onde ela tinha tirado aquilo, mas mandei mensagem para a Ana, que é uma amiga minha. E não é que ela estava lá mesmo? Achei muito engraçado a Polly ter pensado nela do nada e acertado.",
+          "Gostei muito do show, do começo ao fim. Para alguém que não gosta de ir a shows, esse me surpreendeu bastante."
+        ],
+        "destaque": "— Nossa, por que você não pergunta se a Ana veio ver o show do Jão?"
+      }
     }
   ]
 }
