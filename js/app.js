@@ -41,6 +41,7 @@ function validateData(data) {
   assert(Array.isArray(data.aventuras), "A lista de aventuras está ausente.");
 
   const ids = new Set();
+  const byId = new Map(data.aventuras.map((adventure) => [adventure.id, adventure]));
   data.aventuras.forEach((adventure, index) => {
     const label = `Aventura ${index + 1}`;
     assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(adventure.id), `${label}: ID inválido.`);
@@ -48,14 +49,18 @@ function validateData(data) {
     ids.add(adventure.id);
     assert(adventure.demonstracao === true || adventure.demonstracao === false, `${label}: informe demonstracao.`);
     assert(typeof adventure.titulo === "string" && adventure.titulo.trim(), `${label}: título ausente.`);
-    const draft = adventure.status === "em-revisao";
-    assert((draft && adventure.data === null) || /^\d{4}-\d{2}-\d{2}$/.test(adventure.data), `${label}: data deve usar AAAA-MM-DD.`);
+    assert(adventure.data === null || /^\d{4}-\d{2}-\d{2}$/.test(adventure.data), `${label}: data deve usar AAAA-MM-DD.`);
+    if (adventure.dataDoRegistro !== undefined) {
+      const source = byId.get(adventure.dataDoRegistro);
+      assert(adventure.data === null && source && source !== adventure && !source.dataDoRegistro, `${label}: referência de data inválida.`);
+    }
     assert(typeof adventure.local === "string" && adventure.local.trim(), `${label}: local ausente.`);
     assert(adventure.relato && Array.isArray(adventure.relato.paginaEsquerda), `${label}: página esquerda ausente.`);
     assert(adventure.relato && Array.isArray(adventure.relato.paginaDireita), `${label}: página direita ausente.`);
-    assert(adventure.foto && Object.hasOwn(adventure.foto, "src"), `${label}: referência de foto ausente.`);
-    assert(adventure.foto.src || adventure.demonstracao || draft, `${label}: fotografia obrigatória.`);
-    assert(["inicio", "fim"].includes(adventure.composicao?.foto), `${label}: composição de foto inválida.`);
+    if (adventure.foto !== undefined || adventure.composicao?.foto !== undefined) {
+      assert(Object.hasOwn(adventure.foto ?? {}, "src"), `${label}: referência de foto ausente.`);
+      assert(["inicio", "fim"].includes(adventure.composicao?.foto), `${label}: composição de foto inválida.`);
+    }
   });
 }
 
@@ -155,10 +160,11 @@ function createPhoto(photo, isDemo) {
   return figure;
 }
 
-function createAdventureSpread(adventure, index) {
+function createAdventureSpread(adventure, index, date) {
   const [firstPage, secondPage] = adventurePageRange(index);
   const spread = createElement("article", "spread spread--pages");
   spread.id = `aventura-${adventure.id}`;
+  if (!adventure.foto) spread.classList.add("spread--sem-foto");
   spread.dataset.label = adventure.titulo;
   const left = createPage("left", firstPage);
   const right = createPage("right", secondPage);
@@ -166,18 +172,18 @@ function createAdventureSpread(adventure, index) {
   if (adventure.demonstracao) left.content.append(createElement("span", "demo-stamp", "Aventura demonstrativa"));
   const meta = createElement("div", "page__meta");
   meta.append(
-    createElement("span", "page__date", adventure.data === null ? "Data a confirmar" : formatDate(adventure.data)),
+    createElement("span", "page__date", date === null ? "Data a confirmar" : formatDate(date)),
     createElement("span", "", adventure.local),
   );
   left.content.append(meta, createElement("h1", "", adventure.titulo));
 
-  if (adventure.composicao.foto === "inicio") left.content.append(createPhoto(adventure.foto, adventure.demonstracao));
+  if (adventure.composicao?.foto === "inicio") left.content.append(createPhoto(adventure.foto, adventure.demonstracao));
   appendParagraphs(left.content, adventure.relato.paginaEsquerda, adventure.relato.destaque);
   appendParagraphs(right.content, adventure.relato.paginaDireita, adventure.relato.destaque);
-  if (adventure.composicao.foto === "fim") right.content.append(createPhoto(adventure.foto, adventure.demonstracao));
+  if (adventure.composicao?.foto === "fim") right.content.append(createPhoto(adventure.foto, adventure.demonstracao));
 
   if (adventure.nota) right.content.append(createElement("p", "page__note", adventure.nota));
-  for (const engraving of adventure.composicao.gravuras ?? []) {
+  for (const engraving of adventure.composicao?.gravuras ?? []) {
     const image = createElement("img", "page__engraving");
     image.src = engraving;
     image.alt = "";
@@ -241,6 +247,7 @@ function showSpread(index, animate = true) {
 }
 
 function renderBook(data) {
+  const datesById = new Map(data.aventuras.map(({ id, data }) => [id, data]));
   const isDemo = data.aventuras.length && data.aventuras.every((adventure) => adventure.demonstracao);
   const inReview = data.aventuras.some((adventure) => adventure.status === "em-revisao");
   elements.contentStatus.textContent = isDemo ? "conteúdo demonstrativo" : inReview ? "composição em revisão" : "";
@@ -248,7 +255,10 @@ function renderBook(data) {
   const spreads = [
     createCover(data.livro),
     createIntroSpread(data.livro, data.aventuras),
-    ...data.aventuras.map(createAdventureSpread),
+    ...data.aventuras.map((adventure, index) =>
+      createAdventureSpread(adventure, index, adventure.dataDoRegistro
+        ? datesById.get(adventure.dataDoRegistro)
+        : adventure.data)),
     createBackCover(data.livro),
   ];
 

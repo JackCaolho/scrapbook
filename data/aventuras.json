@@ -7,7 +7,7 @@
     "apresentacaoTitulo": "Sobre este diário",
     "apresentacao": [
       "Um lugar para guardar os momentos que não queremos esquecer.",
-      "Cada aventura ocupará duas páginas abertas, com o relato preservado na voz de quem viveu e uma fotografia escolhida para acompanhar a memória."
+      "Cada lugar que conhecemos juntos tem duas páginas, com o relato da visita e, quando houver, uma fotografia."
     ],
     "contracapa": "Este livro cresce uma aventura de cada vez."
   },
@@ -44,6 +44,84 @@
       "composicao": {
         "foto": "fim",
         "gravuras": ["assets/gravuras/001-locomotiva.png"]
+      }
+    },
+    {
+      "id": "002",
+      "demonstracao": false,
+      "titulo": "Farol Santander — Alice no País das Maravilhas",
+      "data": null,
+      "local": "Farol Santander, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos ao Farol Santander para conhecer uma exposição da Alice no País das Maravilhas. Tinha vários ambientes diferentes, umas coisas meio malucas, meio distópicas, e muita coisa feita com materiais recicláveis.",
+          "A gente gosta muito desse tipo de rolê, em que você não fica só olhando as obras, mas entra nos ambientes e interage com as coisas."
+        ],
+        "paginaDireita": [
+          "Uma das partes que mais gostei foi uma sala inteira de espelhos. O chão era de espelho, o teto também, e dava aquela sensação de que você estava dentro de um espelho. Achei muito da hora!",
+          "Tinha também uma parte em que você entrava na toca do coelho. A Polly teve a ideia de fazer um vídeo comigo entrando nas tocas. Eu colocava a cabeça para fora de uma, abaixava e depois aparecia em outra. A gente ficou brincando de fazer isso e eu achei muito engraçada a ideia que ela teve.",
+          "Foi uma exposição bem divertida, principalmente porque tinha bastante coisa para a gente interagir e brincar junto."
+        ]
+      }
+    },
+    {
+      "id": "003",
+      "demonstracao": false,
+      "titulo": "Casa Adoniran",
+      "data": null,
+      "dataDoRegistro": "002",
+      "local": "Casa Adoniran, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Depois da exposição da Alice, fomos almoçar na Casa Adoniran, um restaurante que fica em um terraço e é todo inspirado no Adoniran Barbosa.",
+          "O lugar é muito gostoso, tem aquela cara de botequinho, com paredes de tijolinhos e um ambiente bem de boa. Ficava tocando músicas do Adoniran o tempo todo. Apesar de ser um restaurante mais sofisticado, tinha um clima bem descontraído e aconchegante.",
+          "Eu pedi um picadinho e a Polly pediu uma costela. Meu prato era muito bem servido e a comida estava muito gostosa! Gostei bastante dessa proposta de um restaurante mais elegante, mas que serve aquela comida brasileira que a gente já conhece."
+        ],
+        "paginaDireita": [
+          "Agora, uma coisa engraçada foi a minha saga para conseguir tomar uma cerveja. Primeiro pedi um chope, mas não tinha. Aí pedi uma cerveja, mas o garçom falou que estava quente. Pedi outra marca e também não tinha. Fui tentando outras opções, mas parecia que nenhuma ia dar certo.",
+          "Depois de tanto tentar tomar uma cervejinha, acabei desistindo e não tomei nada alcoólico no almoço.",
+          "Mas, tirando isso, gostei bastante do lugar. É aquele tipo de restaurante em que dá vontade de ficar sentado de boa, comendo, conversando e ouvindo um sambinha."
+        ]
+      }
+    },
+    {
+      "id": "004",
+      "demonstracao": false,
+      "titulo": "Farol Santander — Exposição permanente",
+      "data": null,
+      "dataDoRegistro": "002",
+      "local": "Farol Santander, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Depois do almoço, fomos conhecer as exposições fixas do Farol Santander. Essa parte conta um pouco da história do banco, dos funcionários, dos antigos presidentes e de como tudo funcionava na época.",
+          "Uma coisa que chamou bastante a nossa atenção foi o cheiro do lugar. Tinha um cheiro muito forte e muito específico, parecia naftalina ou alguma coisa do tipo.",
+          "Em uma das salas, tinha um monte de quadros com os antigos presidentes do banco e o período em que cada um ficou no cargo. A gente começou a fazer as contas de quanto tempo cada um tinha sido presidente e ficou procurando quem tinha ficado mais tempo.",
+          "Olhamos praticamente todos os quadros e, pelo que a gente viu, parecia que ninguém tinha ficado mais de uns sete anos no cargo. A gente acabou gastando um tempinho ali só fazendo essas contas."
+        ],
+        "paginaDireita": [
+          "O legal dessa exposição é que a gente já tinha feito esse mesmo passeio muito tempo atrás, quando ainda estávamos nos conhecendo. Foi um dos primeiros rolês que demos juntos, então foi bem legal voltar lá depois de tanto tempo."
+        ]
+      }
+    },
+    {
+      "id": "005",
+      "demonstracao": false,
+      "titulo": "Bar do Cofre",
+      "data": null,
+      "dataDoRegistro": "002",
+      "local": "Farol Santander, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Já mais para a noite, aproveitamos para conhecer o Bar do Cofre, que fica dentro do próprio Farol Santander.",
+          "O que mais me chamou a atenção logo de cara foi a porta. É uma porta de cofre enorme, daquelas de banco mesmo, e você literalmente passa por ela para entrar no bar. Achei muito da hora!",
+          "Na parte onde ficamos, tinha aquelas várias gavetinhas de segurança que as pessoas usavam para guardar suas coisas e que tinham suas próprias chaves.",
+          "Eu e a Polly começamos a viajar na ideia de que talvez alguém tivesse perdido uma dessas chaves há muitos anos e que alguma gavetinha pudesse estar fechada até hoje, sem ninguém saber o que tem dentro. Ficamos um tempinho nessa pira, imaginando o que poderia ter ali."
+        ],
+        "paginaDireita": [
+          "Também tinha um casal sentado na nossa frente e a gente começou a tentar adivinhar a história deles. Nossa teoria era de que estavam no primeiro encontro e que tinha dado muito errado, porque os dois estavam olhando com uma cara de cu um para o outro. A gente ficou naquela de: nossa, ainda bem que não somos eles!",
+          "A Polly pediu uma caipirinha, como ela sempre gosta de pedir nos lugares, e eu pedi um gin tônica. O meu estava bem forte!",
+          "Não ficamos muito tempo lá, até porque não tem muita coisa para fazer além de sentar e tomar uns drinks, mas achei muito legal a temática do lugar. Principalmente por ser um cofre de verdade, que já foi utilizado pelo banco algum dia."
+        ]
       }
     }
   ]

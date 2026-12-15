@@ -266,38 +266,38 @@ button {
   object-position: left center;
 }
 
-#aventura-001 .page {
+:is(#aventura-001, .spread--sem-foto) .page {
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   line-height: 1.4;
 }
 
-#aventura-001 .page p {
+:is(#aventura-001, .spread--sem-foto) .page p {
   margin-bottom: 0.6em;
 }
 
 @media screen {
-  #aventura-001 {
+  :is(#aventura-001, .spread--sem-foto) {
     container-type: inline-size;
   }
 
-  #aventura-001 .page {
+  :is(#aventura-001, .spread--sem-foto) .page {
     min-height: 70.714cqw;
     aspect-ratio: auto;
     overflow: visible;
     padding-bottom: 5rem;
   }
 
-  #aventura-001 .page__number {
+  :is(#aventura-001, .spread--sem-foto) .page__number {
     bottom: 1.5rem;
   }
 
-  #aventura-001 .page__content {
+  :is(#aventura-001, .spread--sem-foto) .page__content {
     height: auto;
   }
 }
 
 @media screen and (max-width: 48rem) {
-  #aventura-001 .page {
+  :is(#aventura-001, .spread--sem-foto) .page {
     min-height: 141.428cqw;
     padding-bottom: 4rem;
   }
@@ -715,12 +715,12 @@ button {
     right: 18mm;
   }
 
-  #aventura-001 .page {
+  :is(#aventura-001, .spread--sem-foto) .page {
     font-size: 16pt;
     line-height: 1.35;
   }
 
-  #aventura-001 .page h1 {
+  :is(#aventura-001, .spread--sem-foto) .page h1 {
     font-size: 26pt;
   }
 

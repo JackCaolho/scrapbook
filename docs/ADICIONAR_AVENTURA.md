@@ -1,6 +1,6 @@
 # Como adicionar uma aventura
 
-## 1. Prepare a fotografia
+## 1. Prepare a fotografia, se houver
 
 Coloque a imagem otimizada em `assets/fotos/`. Prefira JPEG para fotografias e um nome estável em minúsculas, sem espaços, por exemplo:
 
@@ -13,6 +13,8 @@ Mantenha a fotografia original fora do repositório se ela não estiver autoriza
 ## 2. Acrescente o item ao JSON
 
 Edite `data/aventuras.json` e adicione o novo objeto **no fim** de `aventuras`. Não altere IDs ou a ordem de aventuras já impressas.
+
+Use como título o nome do lugar ou da atração. Uma data pode ter vários registros, inclusive dentro do mesmo prédio. Cada nova visita pode ter seu próprio ID. Preserve o jeito informal de contar o passeio e divida o relato conforme o conteúdo. As páginas podem ter texto curto ou ficar parcialmente vazias.
 
 ```json
 {
@@ -45,7 +47,7 @@ Edite `data/aventuras.json` e adicione o novo objeto **no fim** de `aventuras`. 
 
 Use `"inicio"` para colocar a foto na página esquerda ou `"fim"` para colocá-la na página direita. O relato deve ser dividido editorialmente entre as duas listas; o motor nunca inventa ou resume texto.
 
-Para uma composição em revisão, use `"status": "em-revisao"`. Nesse estado, `data` e `foto.src` podem ser `null` enquanto os elementos estiverem pendentes. Remova o status ao concluir a revisão e preencher os campos. Para destacar uma fala com a mesma caligrafia, copie o parágrafo integral para `relato.destaque`.
+Use `"data": null` enquanto a data estiver pendente. Para compartilhar a data de outro registro, use `"data": null` e `"dataDoRegistro": "002"`. Preencha a data diretamente no registro referenciado. Se não houver intenção de adicionar foto, omita `foto` e `composicao.foto`. Para reservar o espaço, use `"src": null` junto à posição escolhida. Para destacar uma fala com a mesma caligrafia, copie o parágrafo integral para `relato.destaque`.
 
 ## 3. Valide
 

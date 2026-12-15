@@ -6,7 +6,7 @@ O projeto é um site estático, sem backend e sem dependências externas de exec
 
 ## Camadas
 
-- `data/aventuras.json` é a única fonte editorial. Cada item representa uma aventura com ID estável e exatamente duas páginas.
+- `data/aventuras.json` é a fonte editorial. Cada item registra uma visita a um local ou atração, com ID independente da data e exatamente duas páginas. Registros da mesma data podem apontar para o ID que guarda essa informação em `dataDoRegistro`.
 - `js/app.js` valida os campos essenciais, calcula a numeração e cria capa, índice, apresentação, aventuras e contracapa.
 - `css/styles.css` contém a direção artística, a simulação discreta de livro, os modos responsivos e a folha de impressão A4.
 - `index.html` mantém somente a estrutura da aplicação e seus controles acessíveis.
@@ -26,7 +26,7 @@ O protótipo de origem permanece intacto em `prototype/Scrapbook_Digital.html`. 
 
 ## Impressão
 
-O modo `@media print` usa `@page { size: A4 portrait; margin: 0 }`. Cada `.page` mede 210 × 297 mm e recebe uma quebra após si. Capas e controles de tela não são impressos nesta primeira versão. Fotografias digitais são ocultadas e deixam uma área vazia de 150 × 100 mm, sem sombra ou fita falsa, para colagem posterior.
+O modo `@media print` usa `@page { size: A4 portrait; margin: 0 }`. Cada `.page` mede 210 × 297 mm e recebe uma quebra após si. Capas e controles de tela ficam fora da impressão. Quando a composição prevê fotografia, a impressão deixa uma área de 150 × 100 mm para colagem posterior.
 
 Margens de encadernação: 25 mm no lado interno e 18 mm no externo. As especificações físicas continuam provisórias até validação com a gráfica.
 

@@ -14,13 +14,14 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "demonstracao", "titulo", "data", "local", "relato", "foto", "composicao"],
+        "required": ["id", "demonstracao", "titulo", "data", "local", "relato"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "demonstracao": { "type": "boolean" },
           "titulo": { "type": "string", "minLength": 1 },
           "status": { "const": "em-revisao" },
           "data": { "type": ["string", "null"], "format": "date" },
+          "dataDoRegistro": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
           "local": { "type": "string", "minLength": 1 },
           "relato": {
             "type": "object",
@@ -42,7 +43,6 @@
           },
           "composicao": {
             "type": "object",
-            "required": ["foto", "gravuras"],
             "properties": {
               "foto": { "enum": ["inicio", "fim"] },
               "gravuras": { "type": "array", "items": { "type": "string" } }
@@ -51,17 +51,22 @@
         },
         "allOf": [
           {
-            "if": { "not": { "required": ["status"] } },
-            "then": { "properties": { "data": { "type": "string" } } }
+            "if": { "required": ["dataDoRegistro"] },
+            "then": { "properties": { "data": { "type": "null" } } }
+          },
+          {
+            "if": { "required": ["foto"] },
+            "then": {
+              "required": ["composicao"],
+              "properties": { "composicao": { "required": ["foto"] } }
+            }
           },
           {
             "if": {
-              "properties": { "demonstracao": { "const": false } },
-              "not": { "required": ["status"] }
+              "required": ["composicao"],
+              "properties": { "composicao": { "required": ["foto"] } }
             },
-            "then": {
-              "properties": { "foto": { "properties": { "src": { "type": "string", "minLength": 1 } } } }
-            }
+            "then": { "required": ["foto"] }
           }
         ]
       }
