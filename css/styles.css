@@ -265,56 +265,62 @@ button {
 
 @media screen {
   .page {
-    --paper-ink: 135 89 58;
     background:
-      var(--paper-mark),
-      radial-gradient(ellipse at 18% 5%, rgb(255 250 232 / 47%), transparent 56%),
-      radial-gradient(ellipse at 88% 82%, rgb(var(--paper-ink) / 7%), transparent 66%),
+      radial-gradient(ellipse var(--paper-tint-size) at var(--paper-tint-at),
+        rgb(var(--paper-tone, 155 112 71) / 18%),
+        rgb(var(--paper-tone, 155 112 71) / 7%) 43%, transparent 100%),
+      radial-gradient(ellipse 68% 57% at var(--paper-light-at), rgb(255 253 239 / 52%), transparent),
       url("../assets/papel/fibras.png") 0 0 / 128px 128px,
       var(--ivory);
   }
 
-  /* The marks are part of the sheet, behind the handwriting and page numbers. */
+  /* Alternate the broad tonal fades through the open sheets, including the index. */
   .page--left {
-    --paper-mark:
-      radial-gradient(ellipse 94% 48% at left center, rgb(var(--paper-ink) / 18%), transparent)
-        left bottom 12% / 36% 17% no-repeat,
-      radial-gradient(ellipse 83% 46% at 8% 50%, rgb(var(--paper-ink) / 10%), transparent)
-        left bottom 9% / 24% 13% no-repeat;
+    --paper-tint-at: 8% 16%;
+    --paper-tint-size: 78% 53%;
+    --paper-light-at: 82% 72%;
   }
 
   .page--right {
-    --paper-mark:
-      linear-gradient(135deg, transparent 47%, rgb(var(--paper-ink) / 13%) 50%,
-        rgb(255 252 240 / 62%) 52%, rgb(223 201 169 / 40%) 84%, rgb(var(--paper-ink) / 10%))
-        right bottom / clamp(2.4rem, 6vw, 4.2rem) clamp(2.4rem, 6vw, 4.2rem) no-repeat,
-      radial-gradient(ellipse 92% 85% at right bottom, rgb(var(--paper-ink) / 15%), transparent)
-        right bottom / 30% 16% no-repeat;
+    --paper-tint-at: 92% 86%;
+    --paper-tint-size: 83% 62%;
+    --paper-light-at: 22% 16%;
   }
 
-  :is(#aventura-002, #aventura-005, #aventura-007) .page--left {
-    --paper-ink: 89 74 64;
-    --paper-mark:
-      radial-gradient(ellipse 76% 48% at 16% 50%, rgb(var(--paper-ink) / 20%), transparent)
-        left 7% bottom 13% / 22% 1.25rem no-repeat,
-      radial-gradient(ellipse 69% 46% at 28% 50%, rgb(var(--paper-ink) / 13%), transparent)
-        left 9% bottom 12% / 15% 0.6rem no-repeat,
-      radial-gradient(ellipse 94% 49% at 5% 50%, rgb(var(--paper-ink) / 9%), transparent)
-        left bottom 8% / 24% 10% no-repeat;
+  :nth-child(3n + 2 of .spread--pages) .page--left {
+    --paper-tint-at: 16% 83%;
+    --paper-tint-size: 71% 59%;
+    --paper-light-at: 76% 13%;
   }
 
-  :is(#aventura-003, #aventura-006, #aventura-008) .page--right {
-    --paper-mark:
-      radial-gradient(ellipse 96% 48% at right center, rgb(var(--paper-ink) / 20%), transparent)
-        right bottom 10% / 36% 18% no-repeat,
-      radial-gradient(ellipse 86% 47% at 88% 50%, rgb(var(--paper-ink) / 10%), transparent)
-        right bottom 7% / 29% 12% no-repeat,
-      radial-gradient(ellipse at center, rgb(var(--paper-ink) / 14%), transparent 68%)
-        right 10% bottom 15% / 1rem 0.65rem no-repeat;
+  :nth-child(3n + 2 of .spread--pages) .page--right {
+    --paper-tint-at: 83% 12%;
+    --paper-tint-size: 75% 63%;
+    --paper-light-at: 23% 77%;
   }
 
-  #aventura-008 .page {
-    --paper-ink: 104 113 90;
+  :nth-child(3n of .spread--pages) .page--left {
+    --paper-tint-at: 82% 10%;
+    --paper-tint-size: 81% 55%;
+    --paper-light-at: 14% 77%;
+  }
+
+  :nth-child(3n of .spread--pages) .page--right {
+    --paper-tint-at: 17% 76%;
+    --paper-tint-size: 66% 56%;
+    --paper-light-at: 83% 25%;
+  }
+
+  :is(#aventura-002, #aventura-007) {
+    --paper-tone: 147 117 139;
+  }
+
+  #aventura-003 {
+    --paper-tone: 162 112 77;
+  }
+
+  :is(#aventura-004, #aventura-008) {
+    --paper-tone: 115 123 96;
   }
 }
 
