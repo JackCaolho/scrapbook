@@ -44,7 +44,7 @@
       "composicao": {
         "foto": "fim",
         "rabiscos": [
-          { "src": "assets/gravuras/001-trem-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita" }
+          { "src": "assets/gravuras/001-trem-rabisco-v2.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 4 }
         ]
       }
     },
@@ -67,7 +67,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/002-toca-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "esquerda" }
+          { "src": "assets/gravuras/002-toca-rabisco-v2.png", "pagina": "direita", "apos": 1, "alinhamento": "esquerda", "linhas": 6 }
         ]
       }
     },
@@ -92,7 +92,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/003-samba-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "direita" }
+          { "src": "assets/gravuras/003-samba-rabisco-v2.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 5 }
         ]
       }
     },
@@ -116,7 +116,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/004-quadros-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
+          { "src": "assets/gravuras/004-quadros-rabisco-v2.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita", "linhas": 5 }
         ]
       }
     },
@@ -142,7 +142,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/005-cofre-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda" }
+          { "src": "assets/gravuras/005-cofre-rabisco-v2.png", "pagina": "esquerda", "apos": 1, "alinhamento": "esquerda", "linhas": 6 }
         ]
       }
     },
@@ -166,7 +166,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/006-vagao-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "direita" }
+          { "src": "assets/gravuras/006-vagao-rabisco-v2.png", "pagina": "direita", "apos": 0, "alinhamento": "direita", "linhas": 5 }
         ]
       }
     },
@@ -196,7 +196,7 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/007-camisetas-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
+          { "src": "assets/gravuras/007-camisetas-rabisco-v2.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita" }
         ]
       }
     },
@@ -222,7 +222,7 @@
       "composicao": {
         "rabiscos": [
           { "src": "assets/gravuras/008-patinha-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
-          { "src": "assets/gravuras/008-trajeto-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+          { "src": "assets/gravuras/008-trajeto-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 4 }
         ]
       }
     },
@@ -249,8 +249,8 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/009-intimacao-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
-          { "src": "assets/gravuras/009-cedula-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+          { "src": "assets/gravuras/009-intimacao-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 4 },
+          { "src": "assets/gravuras/009-cedula-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 4 }
         ]
       }
     },
@@ -273,8 +273,8 @@
       },
       "composicao": {
         "rabiscos": [
-          { "src": "assets/gravuras/010-catedral-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
-          { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+          { "src": "assets/gravuras/010-catedral-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 5 }
         ]
       }
     }

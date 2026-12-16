@@ -55,7 +55,8 @@
                     "src": { "type": "string", "pattern": "^assets/gravuras/[a-z0-9-]+\\.(png|webp)$" },
                     "pagina": { "enum": ["esquerda", "direita"] },
                     "apos": { "type": "integer", "minimum": 0 },
-                    "alinhamento": { "enum": ["esquerda", "centro", "direita"] }
+                    "alinhamento": { "enum": ["esquerda", "centro", "direita"] },
+                    "linhas": { "enum": [4, 5, 6] }
                   }
                 }
               }

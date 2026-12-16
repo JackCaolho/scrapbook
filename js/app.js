@@ -107,6 +107,7 @@ function appendParagraphs(container, paragraphs, highlight, sketches = []) {
       const image = createElement("img", `page__sketch page__sketch--${sketch.alinhamento}`);
       image.src = sketch.src;
       image.alt = "";
+      if (sketch.linhas !== undefined) image.dataset.linhas = sketch.linhas;
       container.append(image);
     }
   }

@@ -6,6 +6,8 @@ Use `composicao.rabiscos` para encaixar anotações visuais entre os parágrafos
 
 Todo relato inclui pelo menos um rabisco na lateral, antes do parágrafo de referência, para que o texto passe ao lado. Use `esquerda` ou `direita` nesse desenho. Rabiscos adicionais podem usar `centro` quando fizer sentido dar uma pausa entre os parágrafos.
 
+Defina `linhas` como `4`, `5` ou `6` para variar a altura dos desenhos de destaque. Omita o campo para usar o tamanho compacto. Confira a composição na tela e no papel A4, sobretudo em páginas com mais texto.
+
 ## Rabiscos dos registros 001–005
 
 Os cinco desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
@@ -46,3 +48,17 @@ Os quatro desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
 - `009-cedula-rabisco.png` · One small crooked theatrical juror ballot slip with two handwritten options exactly “Absolvição” and “Condenação”, each with an empty square checkbox. No other text, no checkmark, no official formatting, with large clear words relative to the slip.
 - `010-catedral-rabisco.png` · A tiny quick front-view sketch of Catedral da Sé in São Paulo, its twin pointed Gothic towers and round central rose window. Two or three loose rays in muted lilac, gold and dusty teal colored pencil sit around the architecture. No text.
 - `010-arcos-rabisco.png` · Two loose pointed Gothic interior arches on thin columns, a few olive-green pencil leaves curling around one pillar and small soft lilac and golden strokes of light through the arches. No text.
+
+## Revisão dos desenhos 001–007
+
+O gerador integrado usou o envelope de The Jury e os arcos da Catedral como referências de acabamento. O pedido comum foi:
+
+> Use case: illustration-story. Style references only: the scrapbook envelope and Gothic arches show the desired finish, not subjects to reproduce. Make a new compact scrapbook pencil vignette in the same slightly refined hand-drawn style: confident irregular sepia contours, subtle pencil hatching and a few muted colored-pencil accents. Clear readable shapes with just enough detail to look finished, neither primitive line icon nor intricate engraving. Compact near-square composition, tight padding, transparent alpha background. No border, backdrop, labels, logos or text.
+
+- `001-trem-rabisco-v2.png` · A small vintage steam locomotive in side three-quarter view, with two or three visible wheels, a few short rails and curling smoke rising above it; lightly suggest mist using airy pencil strokes.
+- `002-toca-rabisco-v2.png` · A whimsical oval rabbit burrow with two bent white rabbit ears peeking out and a small tilted pocket watch beside it. A little lichen and two penciled glints evoke the exhibition, in muted lavender and antique gold.
+- `003-samba-rabisco-v2.png` · A tilted four-string cavaquinho with two loosely drawn music notes and a small suggestion of warm brickwork behind one corner. Subtle terracotta and honey pencil accents.
+- `004-quadros-rabisco-v2.png` · Two old framed portraits, one hanging a bit crooked, with a tiny cluster of hand-drawn tally marks beside them. The faces are simple anonymous silhouettes. Muted olive and archival sepia.
+- `005-cofre-rabisco-v2.png` · A round antique bank vault door in slight three-quarter view, with a sturdy three-spoke handle, short arcs of bolts, two little safety deposit drawers to the side and a plain small key. Muted brown and graphite-gray.
+- `006-vagao-rabisco-v2.png` · One vintage passenger railway carriage, with a few windows and two wheels, as a tiny travel sketch beside a short rail. Light warm sepia and muted olive accents. No locomotive, chimney or lettering.
+- `007-camisetas-rabisco-v2.png` · Two matching concert T-shirts next to each other, slightly overlapping, with exactly the same simple little hand-drawn star on both. A few marks of fabric folds in muted pencil, with subdued slate accents. No lettering or logo.

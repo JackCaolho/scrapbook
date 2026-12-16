@@ -54,6 +54,9 @@ for (const adventure of data.aventuras) {
     assert.match(sketch.src, /^assets\/gravuras\/[a-z0-9-]+\.(png|webp)$/);
     assert.ok(["esquerda", "direita"].includes(sketch.pagina));
     assert.ok(["esquerda", "centro", "direita"].includes(sketch.alinhamento));
+    if (sketch.linhas !== undefined) {
+      assert.ok([4, 5, 6].includes(sketch.linhas), `Tamanho do rabisco inválido em ${adventure.id}.`);
+    }
     const paragraphs = sketch.pagina === "esquerda" ? paginaEsquerda : paginaDireita;
     assert.ok(Number.isInteger(sketch.apos) && sketch.apos >= 0 && sketch.apos <= paragraphs.length);
     await access(path.join(root, sketch.src));

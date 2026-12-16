@@ -374,6 +374,15 @@ button {
   opacity: 0.88;
 }
 
+.page__sketch[data-linhas="4"] { --sketch-lines: 4; }
+.page__sketch[data-linhas="5"] { --sketch-lines: 5; }
+.page__sketch[data-linhas="6"] { --sketch-lines: 6; }
+
+.page__sketch[data-linhas] {
+  width: min(calc(25% + 3% * var(--sketch-lines)), calc(2rem + 1.8rem * var(--sketch-lines)));
+  height: calc(1lh * var(--sketch-lines));
+}
+
 .page__sketch--esquerda {
   float: left;
   margin-inline-end: 0.45em;
@@ -866,6 +875,10 @@ button {
     width: 26mm;
     height: 14mm;
     break-inside: avoid;
+  }
+
+  .page__sketch[data-linhas] {
+    width: calc(12mm + 7.5mm * var(--sketch-lines));
   }
 
   #aventura-001 .photo-slot {
