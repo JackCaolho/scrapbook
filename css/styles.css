@@ -168,10 +168,7 @@ button {
   min-width: 0;
   aspect-ratio: 210 / 297;
   overflow: hidden;
-  background:
-    linear-gradient(rgba(136, 84, 71, 0.04) 1px, transparent 1px) 0 2.8rem / 100% 1.95rem,
-    radial-gradient(circle at 50% 10%, rgba(255, 255, 255, 0.34), transparent 42%),
-    var(--ivory);
+  background: var(--ivory);
   font-family: "Diario Manuscrito V2", cursive;
   font-feature-settings: "calt" 1;
   font-kerning: normal;
@@ -266,13 +263,74 @@ button {
   object-position: left center;
 }
 
-.spread--diario .page {
-  background:
-    radial-gradient(ellipse at 18% 5%, rgb(255 250 232 / 47%), transparent 56%),
-    radial-gradient(ellipse at 88% 82%, rgb(157 109 63 / 10%), transparent 66%),
-    url("../assets/papel/fibras.png") 0 0 / 128px 128px,
-    repeating-linear-gradient(0deg, transparent 0 2.15rem, rgb(124 93 65 / 7%) 2.15rem calc(2.15rem + 1px)),
-    var(--ivory);
+@media screen {
+  .page {
+    --paper-ink: 135 89 58;
+    background:
+      var(--paper-mark),
+      radial-gradient(ellipse at 18% 5%, rgb(255 250 232 / 47%), transparent 56%),
+      radial-gradient(ellipse at 88% 82%, rgb(var(--paper-ink) / 7%), transparent 66%),
+      url("../assets/papel/fibras.png") 0 0 / 128px 128px,
+      var(--ivory);
+  }
+
+  /* The marks are part of the sheet, behind the handwriting and page numbers. */
+  .page--left {
+    --paper-mark:
+      radial-gradient(ellipse 94% 48% at left center, rgb(var(--paper-ink) / 18%), transparent)
+        left bottom 12% / 36% 17% no-repeat,
+      radial-gradient(ellipse 83% 46% at 8% 50%, rgb(var(--paper-ink) / 10%), transparent)
+        left bottom 9% / 24% 13% no-repeat;
+  }
+
+  .page--right {
+    --paper-mark:
+      linear-gradient(135deg, transparent 47%, rgb(var(--paper-ink) / 13%) 50%,
+        rgb(255 252 240 / 62%) 52%, rgb(223 201 169 / 40%) 84%, rgb(var(--paper-ink) / 10%))
+        right bottom / clamp(2.4rem, 6vw, 4.2rem) clamp(2.4rem, 6vw, 4.2rem) no-repeat,
+      radial-gradient(ellipse 92% 85% at right bottom, rgb(var(--paper-ink) / 15%), transparent)
+        right bottom / 30% 16% no-repeat;
+  }
+
+  :is(#aventura-002, #aventura-005, #aventura-007) .page--left {
+    --paper-ink: 89 74 64;
+    --paper-mark:
+      radial-gradient(ellipse 76% 48% at 16% 50%, rgb(var(--paper-ink) / 20%), transparent)
+        left 7% bottom 13% / 22% 1.25rem no-repeat,
+      radial-gradient(ellipse 69% 46% at 28% 50%, rgb(var(--paper-ink) / 13%), transparent)
+        left 9% bottom 12% / 15% 0.6rem no-repeat,
+      radial-gradient(ellipse 94% 49% at 5% 50%, rgb(var(--paper-ink) / 9%), transparent)
+        left bottom 8% / 24% 10% no-repeat;
+  }
+
+  :is(#aventura-003, #aventura-006, #aventura-008) .page--right {
+    --paper-mark:
+      radial-gradient(ellipse 96% 48% at right center, rgb(var(--paper-ink) / 20%), transparent)
+        right bottom 10% / 36% 18% no-repeat,
+      radial-gradient(ellipse 86% 47% at 88% 50%, rgb(var(--paper-ink) / 10%), transparent)
+        right bottom 7% / 29% 12% no-repeat,
+      radial-gradient(ellipse at center, rgb(var(--paper-ink) / 14%), transparent 68%)
+        right 10% bottom 15% / 1rem 0.65rem no-repeat;
+  }
+
+  #aventura-008 .page {
+    --paper-ink: 104 113 90;
+  }
+}
+
+@media screen and (max-width: 48rem) {
+  .spread--pages:not(.spread--diario) {
+    container-type: inline-size;
+  }
+
+  .spread--pages:not(.spread--diario) .page--left {
+    aspect-ratio: auto;
+    min-height: 141.428cqw;
+  }
+
+  .spread--pages:not(.spread--diario) .page--left .page__content {
+    height: auto;
+  }
 }
 
 .spread--diario .page__content h1::after {
@@ -788,10 +846,6 @@ button {
   #aventura-001 .page__engraving {
     width: 45mm;
     max-height: 21mm;
-  }
-
-  .spread--diario .page {
-    background: var(--ivory);
   }
 
   .page__sketch {
