@@ -262,19 +262,106 @@
       "local": "São Paulo — SP",
       "relato": {
         "paginaEsquerda": [
-          "Nesse dia, eu e a Polly fomos assistir a um show de luzes dentro da Catedral da Sé. O show contava um pouco da história da catedral, de como ela foi construída, utilizando projeções em praticamente todas as paredes.",
-          "Teve um momento muito bonito em que parecia que a própria catedral estava sendo construída na nossa frente. Como as projeções tomavam conta de todo o ambiente, dava realmente a sensação de que as paredes e toda aquela estrutura estavam sendo erguidas."
+          "Nesse dia, eu e a Polly fomos até a Catedral da Sé para assistir a um show de luzes. Era uma apresentação imersiva que contava toda a história da catedral, desde a sua construção, utilizando projeções espalhadas por todo o ambiente.",
+          "O que achei muito legal nesse show é que não era simplesmente uma apresentação em que você ficava olhando para uma tela. As próprias paredes da catedral faziam parte do espetáculo. Você podia olhar para vários lados e sempre tinha alguma coisa acontecendo.",
+          "Teve um momento muito bonito em que eles simulavam a construção da catedral. Conforme as projeções iam acontecendo, parecia que toda aquela estrutura estava sendo erguida na nossa frente. Achei muito interessante a forma como utilizaram a própria arquitetura do lugar para contar a história da sua construção."
         ],
         "paginaDireita": [
-          "Mas a parte que eu mais gostei foi quando transformaram toda a catedral em uma espécie de floresta. Era como se a gente estivesse no meio de uma selva mesmo, porque todo o ambiente estava iluminado e coberto pelas projeções.",
-          "Também teve vários momentos com aquelas luzes sambando de um lado para o outro, preenchendo todo o espaço da catedral. Era muito bonito de ver.",
-          "A Polly chegou até a chorar durante o show. Eu fiquei impressionado com tudo aquilo e, com certeza, foi um dos shows imersivos mais bonitos que já vi em toda a minha vida. Foi muito da hora!"
+          "Mas, de todos os momentos do show, o que eu mais gostei foi quando transformaram a catedral inteira em uma espécie de selva. Como as projeções tomavam conta de praticamente todo o ambiente, dava muito a sensação de que a gente estava no meio de uma floresta. Era muito doido estar dentro de uma catedral e, ao mesmo tempo, ter aquela sensação de estar em um lugar completamente diferente.",
+          "Também teve momentos que remetiam ao espaço e outros em que ficavam várias luzes sambando de um lado para o outro. Era tanta coisa acontecendo ao nosso redor que dava vontade de ficar olhando para todos os cantos para não perder nada.",
+          "Lembro que a Polly chegou até a chorar durante a apresentação, de tão bonito que estava. Eu também fiquei muito impressionado com o que fizeram naquele lugar.",
+          "Eu e a Polly gostamos bastante de experiências imersivas, mas essa foi muito diferente das outras que já fizemos. A própria estrutura da Catedral da Sé, junto com todas aquelas projeções, fazia com que o show fosse ainda mais impressionante.",
+          "Com certeza foi um dos shows imersivos mais bonitos que já vi em toda a minha vida. Foi muito da hora!"
         ]
       },
       "composicao": {
         "rabiscos": [
           { "src": "assets/gravuras/010-catedral-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 6 },
           { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 5 }
+        ]
+      }
+    },
+    {
+      "id": "011",
+      "demonstracao": false,
+      "titulo": "Cantos da Mata",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Uma vez, aproveitamos um feriado prolongado para passar uns três dias em um lugar chamado Cantos da Mata. Era um lugar bem no meio da natureza, que tinha uma proposta que lembrava uma espécie de retiro.",
+          "Chegamos lá à tarde e já tinha um pessoal observando os pássaros. O lugar tinha muito essa vibe de ficar mais próximo da natureza, andar pelas trilhas, observar os animais e passar um tempo por ali sem muita pressa.",
+          "Ficamos em um chalezinho de madeira super charmoso e, dessa vez, levamos a Gaia junto com a gente.",
+          "Inclusive, de nós três, a Gaia foi, com certeza, quem mais se divertiu nessa viagem. O lugar tinha bastante espaço aberto, alguns campos e umas trilhas curtinhas que dava para fazer. A gente deixou ela bem à vontade para explorar tudo aquilo, correr e brincar. Tinha bastante espaço para ela gastar toda aquela energia.",
+          "Infelizmente, a nossa experiência com a hospedagem não foi tão legal quanto esperávamos. A pessoa que estava sendo nossa anfitriã foi bem rude com a gente e parecia não ter muita disposição para explicar como funcionavam as coisas por lá."
+        ],
+        "paginaDireita": [
+          "Acabamos até passando um pouco de fome durante a estadia. A ideia era aproveitar o feriado e passar alguns dias naquele lugar, mas a falta de orientação e de coisas para fazer acabou atrapalhando bastante os nossos planos.",
+          "Apesar disso, teve pelo menos um dia em que conseguimos aproveitar bem o passeio. Saímos para conhecer melhor o lugar, andamos bastante, fizemos algumas trilhas e deixamos a Gaia brincar à vontade.",
+          "Também ficamos um tempinho na beira do lago, só admirando a natureza. Essa foi uma das partes mais gostosas da viagem, porque era justamente esse tipo de coisa que a gente tinha ido até lá para fazer.",
+          "O lugar em si era muito bonito, o chalezinho era charmoso e tinha bastante natureza ao redor. O problema mesmo foi que não gostamos da forma como fomos recebidos e, depois de explorar o lugar, já não tínhamos muita coisa para fazer.",
+          "No fim, decidimos voltar para casa antes do que tínhamos planejado. Não conseguimos aproveitar todo o feriado como imaginávamos, mas pelo menos a Gaia aproveitou bastante. Para ela, aquela viagem foi uma maravilha!"
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/011-chale-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita", "linhas": 5 },
+          { "src": "assets/gravuras/011-lago-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "esquerda", "linhas": 4 }
+        ]
+      }
+    },
+    {
+      "id": "012",
+      "demonstracao": false,
+      "titulo": "Parque do Centenário",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "O Parque do Centenário é um lugar que eu e a Polly já fomos várias vezes, mas acho que esse dia representa muito bem o tipo de rolê de parque que a gente gosta de fazer.",
+          "Dessa vez, fomos eu, a Polly, o Gabriel, o Felipe e a Pamela. A ideia era passar um tempo no parque, jogar algumas coisas, fazer um piquenique e aproveitar o dia juntos.",
+          "Antes de irmos para lá, passamos no mercado para comprar algumas coisas para comer e montar o nosso piquenique. Também levamos uma bola de vôlei e o nosso kit de badminton, para ter algumas coisas para fazer durante o dia.",
+          "Conseguimos montar a rede de badminton lá no parque e acabamos utilizando ela tanto para jogar badminton quanto para jogar vôlei. Ficamos um bom tempinho jogando, alternando entre os dois."
+        ],
+        "paginaDireita": [
+          "Também montamos o nosso piquenique e ficamos um tempo na sombra, comendo e aproveitando o parque. O legal desse tipo de rolê é que a gente não precisa ficar fazendo alguma coisa o tempo inteiro. Dá para jogar um pouco, parar para comer, ficar conversando e depois voltar a jogar.",
+          "O Parque do Centenário também tem alguns lugarzinhos legais para andar, então aproveitamos para dar uma volta por lá e ficar um pouco na beira do lago.",
+          "Esse é um parque que a gente já conhece bastante, justamente por ter ido outras vezes. Mas acho que o mais legal desse dia foi ter levado várias coisas para fazer e ter conseguido aproveitar o espaço do parque de várias formas diferentes.",
+          "É muito o estilo de passeio que eu e a Polly gostamos de fazer. Passar no mercado, comprar algumas coisinhas para comer, levar alguma coisa para jogar e passar a tarde no parque com o pessoal.",
+          "Não tinha nenhuma programação muito elaborada para esse dia. A gente só queria aproveitar o parque e a companhia de todo mundo, e acabou sendo um dia bem legal."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/012-jogos-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita", "linhas": 5 },
+          { "src": "assets/gravuras/012-piquenique-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 6 }
+        ]
+      }
+    },
+    {
+      "id": "013",
+      "demonstracao": false,
+      "titulo": "Point do Gordão",
+      "data": null,
+      "dataDoRegistro": "012",
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Depois daquele dia no Parque do Centenário, fomos conhecer um restaurante chamado Point do Gordão. Estávamos com o mesmo pessoal do parque: eu, a Polly, o Gabriel, o Felipe e a Pâmela.",
+          "É uma espécie de churrascaria, meio restaurante, que tem uma proposta de servir muita comida, mas muita comida mesmo. São aqueles pratos feitos para pedir em grupo e todo mundo comer junto.",
+          "Nesse dia, pedimos uma picanha com aligot. Quando chegou o prato, era uma quantidade absurda de comida, que servia facilmente cinco ou seis pessoas. Éramos cinco e conseguimos nos empanturrar a rodo.",
+          "O mais legal é que essa foi a primeira vez que fomos ao Point do Gordão, mas acabou sendo um daqueles lugares que a gente conhece e depois começa a levar todo mundo para conhecer também."
+        ],
+        "paginaDireita": [
+          "Depois desse dia, voltamos lá várias vezes, com diferentes grupos de amigos. Levamos a Paloma, o Kizuka e até a Selita. Sempre acabávamos apresentando o restaurante para mais alguém.",
+          "É um lugar que combina bastante com esses nossos rolês em grupo, principalmente pela proposta de pedir um prato enorme e dividir a comida com todo mundo.",
+          "Acho legal registrar justamente essa primeira vez, porque naquele dia a gente foi comer depois do parque e acabou descobrindo um restaurante que frequentaríamos várias outras vezes."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/013-picanha-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/013-mesa-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "esquerda", "linhas": 4 }
         ]
       }
     }

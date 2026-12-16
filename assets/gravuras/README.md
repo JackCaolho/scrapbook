@@ -62,3 +62,16 @@ O gerador integrado usou o envelope de The Jury e os arcos da Catedral como refe
 - `005-cofre-rabisco-v2.png` · A round antique bank vault door in slight three-quarter view, with a sturdy three-spoke handle, short arcs of bolts, two little safety deposit drawers to the side and a plain small key. Muted brown and graphite-gray.
 - `006-vagao-rabisco-v2.png` · One vintage passenger railway carriage, with a few windows and two wheels, as a tiny travel sketch beside a short rail. Light warm sepia and muted olive accents. No locomotive, chimney or lettering.
 - `007-camisetas-rabisco-v2.png` · Two matching concert T-shirts next to each other, slightly overlapping, with exactly the same simple little hand-drawn star on both. A few marks of fabric folds in muted pencil, with subdued slate accents. No lettering or logo.
+
+## Desenhos dos registros 011–013
+
+O gerador integrado usou os arcos da Catedral e o cofre como referências de estilo. O pedido comum foi:
+
+> Use case: illustration-story. Create a compact personal scrapbook illustration in softly colored pencil. The supplied envelope-free arches and vault pictures are style references only: warm sepia contours, gentle graphite hatching, muted color notes, and a finished hand-drawn look. Square or slightly horizontal, tightly composed, visually clear at a few centimeters wide. Actual transparent alpha, no background paper, border, type, or logos.
+
+- `011-chale-rabisco.png` · A small charming wood cabin tucked among a few trees and a small dog running freely over the foreground grass. The dog is an impression in motion with no identifiable breed or individual markings. Moss green, sepia brown and warm cream pencil.
+- `011-lago-rabisco.png` · A quiet forest pond with a few tree silhouettes on the shore, subtle reflections, and two little birds. Loose olive and muted teal colored pencil. Compact isolated vignette with soft edges fading into transparency.
+- `012-jogos-rabisco.png` · A simple badminton net set up on park grass, with two crossed badminton rackets, clearly recognizable shuttlecock and one paneled volleyball in front. Muted teal, ochre and olive.
+- `012-piquenique-rabisco.png` · A checkered picnic blanket spread under a lakeside tree, with a few simple snacks and a small suggestion of the calm tree-lined lake behind it. A single compact vignette, olive, blue-green and muted terracotta pencil.
+- `013-picanha-rabisco.png` · An ample oval serving platter of Brazilian sliced grilled picanha with a visible fat cap, beside a generous portion of creamy aligot with a short ribbon of melted cheese lifted by a serving spoon. Warm caramel, umber and cream colored pencil.
+- `013-mesa-rabisco.png` · An overhead view of a little restaurant table set for five, exactly five plates with simple cutlery. Off to one side, a tiny charcoal grill with muted glowing embers. Warm sepia and terracotta colored pencil with clear silhouettes.
