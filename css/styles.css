@@ -408,38 +408,38 @@ button {
   clear: both;
 }
 
-:is(#aventura-001, .spread--sem-foto) .page {
+.spread--diario .page {
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   line-height: 1.4;
 }
 
-:is(#aventura-001, .spread--sem-foto) .page p {
+.spread--diario .page p {
   margin-bottom: 0.6em;
 }
 
 @media screen {
-  :is(#aventura-001, .spread--sem-foto) {
+  .spread--diario {
     container-type: inline-size;
   }
 
-  :is(#aventura-001, .spread--sem-foto) .page {
+  .spread--diario .page {
     min-height: 70.714cqw;
     aspect-ratio: auto;
     overflow: visible;
     padding-bottom: 5rem;
   }
 
-  :is(#aventura-001, .spread--sem-foto) .page__number {
+  .spread--diario .page__number {
     bottom: 1.5rem;
   }
 
-  :is(#aventura-001, .spread--sem-foto) .page__content {
+  .spread--diario .page__content {
     height: auto;
   }
 }
 
 @media screen and (max-width: 48rem) {
-  :is(#aventura-001, .spread--sem-foto) .page {
+  .spread--diario .page {
     min-height: 141.428cqw;
     padding-bottom: 4rem;
   }
@@ -469,6 +469,22 @@ button {
   transform: rotate(-1.2deg);
 }
 
+.photo-slot--vertical {
+  width: min(60%, 12rem);
+  aspect-ratio: 2 / 3;
+}
+
+@media screen {
+  .photo-slot:has(> img) {
+    width: min(83%, 23rem);
+    aspect-ratio: auto;
+  }
+
+  .photo-slot--vertical:has(> img) {
+    width: min(60%, 12rem);
+  }
+}
+
 .photo-slot::before,
 .photo-slot::after {
   position: absolute;
@@ -490,13 +506,17 @@ button {
   transform: rotate(5deg);
 }
 
-.photo-slot img,
+.photo-slot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .photo-slot__placeholder {
   display: grid;
   width: 100%;
   height: 100%;
   place-items: center;
-  object-fit: cover;
 }
 
 .photo-slot__placeholder {
@@ -837,6 +857,11 @@ button {
     transform: none;
   }
 
+  .photo-slot--vertical {
+    width: 100mm;
+    height: 150mm;
+  }
+
   .photo-slot::before,
   .photo-slot::after,
   .photo-slot img,
@@ -857,12 +882,12 @@ button {
     right: 18mm;
   }
 
-  :is(#aventura-001, .spread--sem-foto) .page {
+  .spread--diario .page {
     font-size: 16pt;
     line-height: 1.35;
   }
 
-  :is(#aventura-001, .spread--sem-foto) .page h1 {
+  .spread--diario .page h1 {
     font-size: 26pt;
   }
 

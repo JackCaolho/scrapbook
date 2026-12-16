@@ -60,6 +60,7 @@ function validateData(data) {
     if (adventure.foto !== undefined || adventure.composicao?.foto !== undefined) {
       assert(Object.hasOwn(adventure.foto ?? {}, "src"), `${label}: referência de foto ausente.`);
       assert(["inicio", "fim"].includes(adventure.composicao?.foto), `${label}: composição de foto inválida.`);
+      assert(adventure.foto.orientacao === undefined || adventure.foto.orientacao === "vertical", `${label}: orientação de foto inválida.`);
     }
   });
 }
@@ -153,6 +154,7 @@ function createIntroSpread(book, adventures) {
 
 function createPhoto(photo, isDemo) {
   const figure = createElement("figure", "photo-slot");
+  if (photo.orientacao === "vertical") figure.classList.add("photo-slot--vertical");
   if (photo.src) {
     const image = createElement("img");
     image.src = photo.src;
@@ -177,7 +179,6 @@ function createAdventureSpread(adventure, index, date) {
   const spread = createElement("article", "spread spread--pages");
   spread.id = `aventura-${adventure.id}`;
   spread.classList.add("spread--diario");
-  if (!adventure.foto) spread.classList.add("spread--sem-foto");
   spread.dataset.label = adventure.titulo;
   const left = createPage("left", firstPage);
   const right = createPage("right", secondPage);

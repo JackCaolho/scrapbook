@@ -47,6 +47,8 @@ Use como título o nome do lugar ou da atração. Uma data pode ter vários regi
 
 Use `"inicio"` para colocar a foto na página esquerda ou `"fim"` para colocá-la na página direita. O relato deve ser dividido editorialmente entre as duas listas; o motor nunca inventa ou resume texto.
 
+Para uma fotografia em retrato, inclua `"orientacao": "vertical"` dentro de `foto`. Na tela, o livro respeita o enquadramento do arquivo. Na impressão, a reserva para colar a foto mede 10 × 15 cm e acompanha a orientação. Um registro com data e fotografia fornecidas pode ter as duas listas de parágrafos vazias até chegar o relato.
+
 Use `"data": null` enquanto a data estiver pendente. Para compartilhar a data de outro registro, use `"data": null` e `"dataDoRegistro": "002"`. Preencha a data diretamente no registro referenciado. Se não houver intenção de adicionar foto, omita `foto` e `composicao.foto`. Para reservar o espaço, use `"src": null` junto à posição escolhida. Para destacar uma fala com a mesma caligrafia, copie o parágrafo integral para `relato.destaque`.
 
 ## 3. Valide

@@ -17,7 +17,7 @@
       "demonstracao": false,
       "status": "em-revisao",
       "titulo": "Paranapiacaba",
-      "data": null,
+      "data": "2026-10-11",
       "local": "Paranapiacaba — Santo André, SP",
       "relato": {
         "paginaEsquerda": [
@@ -37,9 +37,8 @@
         "destaque": "— Mano, maior do que a minha preguiça, só a minha curiosidade mesmo."
       },
       "foto": {
-        "src": null,
-        "alt": "",
-        "legenda": ""
+        "src": "assets/fotos/001-paranapiacaba.jpg",
+        "alt": "Gustavo e Polly de capas de chuva em frente ao trem."
       },
       "composicao": {
         "foto": "fim",
@@ -52,7 +51,7 @@
       "id": "002",
       "demonstracao": false,
       "titulo": "Farol Santander — Alice no País das Maravilhas",
-      "data": null,
+      "data": "2026-11-07",
       "local": "Farol Santander, São Paulo — SP",
       "relato": {
         "paginaEsquerda": [
@@ -90,7 +89,13 @@
           "Mas, tirando isso, gostei bastante do lugar. É aquele tipo de restaurante em que dá vontade de ficar sentado de boa, comendo, conversando e ouvindo um sambinha."
         ]
       },
+      "foto": {
+        "src": "assets/fotos/003-casa-adoniran.jpg",
+        "alt": "Polly à mesa na Casa Adoniran, com os pratos do almoço em primeiro plano.",
+        "orientacao": "vertical"
+      },
       "composicao": {
+        "foto": "fim",
         "rabiscos": [
           { "src": "assets/gravuras/003-samba-rabisco-v2.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 5 }
         ]
@@ -204,7 +209,7 @@
       "id": "008",
       "demonstracao": false,
       "titulo": "Parque Ibirapuera",
-      "data": null,
+      "data": "2025-10-26",
       "local": "São Paulo — SP",
       "relato": {
         "paginaEsquerda": [
@@ -219,7 +224,12 @@
           "Apesar de não ter dado certo o nosso plano inicial, acabou sendo uma tarde bem gostosa com todo mundo."
         ]
       },
+      "foto": {
+        "src": "assets/fotos/008-ibirapuera.jpg",
+        "alt": "Selfie de três pessoas descansando à sombra das árvores no Ibirapuera."
+      },
       "composicao": {
+        "foto": "fim",
         "rabiscos": [
           { "src": "assets/gravuras/008-patinha-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
           { "src": "assets/gravuras/008-trajeto-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 4 }
@@ -258,26 +268,31 @@
       "id": "010",
       "demonstracao": false,
       "titulo": "Luzes na Catedral da Sé",
-      "data": null,
+      "data": "2026-06-20",
       "local": "São Paulo — SP",
       "relato": {
         "paginaEsquerda": [
           "Nesse dia, eu e a Polly fomos até a Catedral da Sé para assistir a um show de luzes. Era uma apresentação imersiva que contava toda a história da catedral, desde a sua construção, utilizando projeções espalhadas por todo o ambiente.",
           "O que achei muito legal nesse show é que não era simplesmente uma apresentação em que você ficava olhando para uma tela. As próprias paredes da catedral faziam parte do espetáculo. Você podia olhar para vários lados e sempre tinha alguma coisa acontecendo.",
-          "Teve um momento muito bonito em que eles simulavam a construção da catedral. Conforme as projeções iam acontecendo, parecia que toda aquela estrutura estava sendo erguida na nossa frente. Achei muito interessante a forma como utilizaram a própria arquitetura do lugar para contar a história da sua construção."
+          "Teve um momento muito bonito em que eles simulavam a construção da catedral. Conforme as projeções iam acontecendo, parecia que toda aquela estrutura estava sendo erguida na nossa frente. Achei muito interessante a forma como utilizaram a própria arquitetura do lugar para contar a história da sua construção.",
+          "Mas, de todos os momentos do show, o que eu mais gostei foi quando transformaram a catedral inteira em uma espécie de selva. Como as projeções tomavam conta de praticamente todo o ambiente, dava muito a sensação de que a gente estava no meio de uma floresta. Era muito doido estar dentro de uma catedral e, ao mesmo tempo, ter aquela sensação de estar em um lugar completamente diferente."
         ],
         "paginaDireita": [
-          "Mas, de todos os momentos do show, o que eu mais gostei foi quando transformaram a catedral inteira em uma espécie de selva. Como as projeções tomavam conta de praticamente todo o ambiente, dava muito a sensação de que a gente estava no meio de uma floresta. Era muito doido estar dentro de uma catedral e, ao mesmo tempo, ter aquela sensação de estar em um lugar completamente diferente.",
           "Também teve momentos que remetiam ao espaço e outros em que ficavam várias luzes sambando de um lado para o outro. Era tanta coisa acontecendo ao nosso redor que dava vontade de ficar olhando para todos os cantos para não perder nada.",
           "Lembro que a Polly chegou até a chorar durante a apresentação, de tão bonito que estava. Eu também fiquei muito impressionado com o que fizeram naquele lugar.",
           "Eu e a Polly gostamos bastante de experiências imersivas, mas essa foi muito diferente das outras que já fizemos. A própria estrutura da Catedral da Sé, junto com todas aquelas projeções, fazia com que o show fosse ainda mais impressionante.",
           "Com certeza foi um dos shows imersivos mais bonitos que já vi em toda a minha vida. Foi muito da hora!"
         ]
       },
+      "foto": {
+        "src": "assets/fotos/010-catedral-da-se.jpg",
+        "alt": "Gustavo e Polly sentados na Catedral da Sé com os arcos iluminados ao fundo."
+      },
       "composicao": {
+        "foto": "fim",
         "rabiscos": [
           { "src": "assets/gravuras/010-catedral-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 6 },
-          { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 5 }
+          { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "esquerda", "linhas": 5 }
         ]
       }
     },
@@ -285,7 +300,7 @@
       "id": "011",
       "demonstracao": false,
       "titulo": "Cantos da Mata",
-      "data": null,
+      "data": "2026-04-20",
       "local": "Local a confirmar",
       "relato": {
         "paginaEsquerda": [
@@ -314,7 +329,7 @@
       "id": "012",
       "demonstracao": false,
       "titulo": "Parque do Centenário",
-      "data": null,
+      "data": "2025-12-21",
       "local": "Local a confirmar",
       "relato": {
         "paginaEsquerda": [
@@ -358,11 +373,34 @@
           "Acho legal registrar justamente essa primeira vez, porque naquele dia a gente foi comer depois do parque e acabou descobrindo um restaurante que frequentaríamos várias outras vezes."
         ]
       },
+      "foto": {
+        "src": "assets/fotos/013-point-do-gordao.jpg",
+        "alt": "Selfie do grupo de cinco amigos à mesa no Point do Gordão."
+      },
       "composicao": {
+        "foto": "fim",
         "rabiscos": [
           { "src": "assets/gravuras/013-picanha-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita", "linhas": 6 },
           { "src": "assets/gravuras/013-mesa-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "esquerda", "linhas": 4 }
         ]
+      }
+    },
+    {
+      "id": "014",
+      "demonstracao": false,
+      "titulo": "Parque Marisa",
+      "data": "2025-07-06",
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [],
+        "paginaDireita": []
+      },
+      "foto": {
+        "src": "assets/fotos/014-parque-marisa.jpg",
+        "alt": "Selfie de quatro pessoas a bordo de um brinquedo no Parque Marisa, sob luzes roxas."
+      },
+      "composicao": {
+        "foto": "fim"
       }
     }
   ]

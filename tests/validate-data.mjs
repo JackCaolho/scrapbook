@@ -31,6 +31,7 @@ for (const adventure of data.aventuras) {
   if (adventure.foto !== undefined || adventure.composicao?.foto !== undefined) {
     assert.ok(["inicio", "fim"].includes(adventure.composicao?.foto), `Composição inválida em ${adventure.id}`);
     assert.ok(Object.hasOwn(adventure.foto ?? {}, "src"), `Foto ausente em ${adventure.id}`);
+    assert.ok([undefined, "vertical"].includes(adventure.foto.orientacao), `Orientação de foto inválida em ${adventure.id}`);
   }
 
   const { paginaEsquerda, paginaDireita, destaque } = adventure.relato;
@@ -44,11 +45,13 @@ for (const adventure of data.aventuras) {
   }
 
   const sketches = adventure.composicao?.rabiscos ?? [];
-  if (!adventure.demonstracao) {
+  if (!adventure.demonstracao && (paginaEsquerda.length || paginaDireita.length)) {
     assert.ok(sketches.some(({ pagina, apos, alinhamento }) => {
       const paragraphs = pagina === "esquerda" ? paginaEsquerda : paginaDireita;
       return ["esquerda", "direita"].includes(alinhamento) && apos < paragraphs.length;
     }), `O registro ${adventure.id} precisa de um rabisco com texto ao lado.`);
+  } else if (!adventure.demonstracao) {
+    assert.ok(adventure.foto?.src, `O registro ${adventure.id} precisa de relato ou fotografia.`);
   }
   for (const sketch of sketches) {
     assert.match(sketch.src, /^assets\/gravuras\/[a-z0-9-]+\.(png|webp)$/);
