@@ -225,6 +225,58 @@
           { "src": "assets/gravuras/008-trajeto-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
         ]
       }
+    },
+    {
+      "id": "009",
+      "demonstracao": false,
+      "titulo": "The Jury",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos assistir a uma peça de teatro chamada The Jury, que simulava um julgamento em que a própria plateia fazia parte do júri.",
+          "Para chamar ela para esse rolê, fiz uma intimação, imitando aquelas da Justiça brasileira, como se nós dois tivéssemos sido convocados para comparecer ao julgamento como jurados.",
+          "A dinâmica da peça era muito legal. A gente escaneava um QR Code pelo celular, que abria uma página por onde conseguíamos votar. A cada uns 15 minutos, eles interrompiam a apresentação para que a gente decidisse se aceitava determinadas provas, quais argumentos considerava válidos e até que caminho a peça iria tomar.",
+          "O caso envolvia uma mulher muito rica que havia morrido. A história tinha toda uma questão de relacionamentos, dinheiro, herança e assassinato. Uma das possibilidades era que ela tivesse matado um dos seus companheiros e depois tirado a própria vida. A outra era que ela tivesse sido assassinada.",
+          "O rapaz que estava sendo julgado tinha um relacionamento secreto com essa mulher e poderia acabar ganhando rios de dinheiro por conta disso. Ele era um cara de origem periférica, e a peça também trabalhava bastante essa questão do estereótipo que as pessoas tinham sobre ele."
+        ],
+        "paginaDireita": [
+          "No final, eu e a Polly votamos pela condenação, porque, na nossa cabeça, tudo indicava que ele era o autor do crime. Só que tinha umas 100 pessoas no teatro e, para nossa surpresa, quase todo mundo votou pela absolvição.",
+          "Depois da peça, ficamos discutindo sobre isso. A gente ficou com uma pulga atrás da orelha, pensando se algumas pessoas não teriam votado pela absolvição por medo de parecerem preconceituosas por conta da origem do rapaz.",
+          "O que não fazia sentido para a gente era que tinham sido apresentadas várias provas contra ele e ninguém tinha explicado várias daquelas coisas. A gente não conseguia entender como o pessoal simplesmente desconsiderou tudo aquilo.",
+          "Achamos muito divertida essa dinâmica de participar da peça e tomar decisões durante o julgamento. E ainda saímos do teatro discutindo o caso, porque não concordamos nem um pouco com a decisão da grande maioria."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/009-intimacao-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
+          { "src": "assets/gravuras/009-cedula-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+        ]
+      }
+    },
+    {
+      "id": "010",
+      "demonstracao": false,
+      "titulo": "Luzes na Catedral da Sé",
+      "data": null,
+      "local": "São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos assistir a um show de luzes dentro da Catedral da Sé. O show contava um pouco da história da catedral, de como ela foi construída, utilizando projeções em praticamente todas as paredes.",
+          "Teve um momento muito bonito em que parecia que a própria catedral estava sendo construída na nossa frente. Como as projeções tomavam conta de todo o ambiente, dava realmente a sensação de que as paredes e toda aquela estrutura estavam sendo erguidas."
+        ],
+        "paginaDireita": [
+          "Mas a parte que eu mais gostei foi quando transformaram toda a catedral em uma espécie de floresta. Era como se a gente estivesse no meio de uma selva mesmo, porque todo o ambiente estava iluminado e coberto pelas projeções.",
+          "Também teve vários momentos com aquelas luzes sambando de um lado para o outro, preenchendo todo o espaço da catedral. Era muito bonito de ver.",
+          "A Polly chegou até a chorar durante o show. Eu fiquei impressionado com tudo aquilo e, com certeza, foi um dos shows imersivos mais bonitos que já vi em toda a minha vida. Foi muito da hora!"
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/010-catedral-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita" },
+          { "src": "assets/gravuras/010-arcos-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda" }
+        ]
+      }
     }
   ]
 }

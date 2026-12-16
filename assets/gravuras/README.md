@@ -35,3 +35,14 @@ Os dois desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
 
 - `008-patinha-rabisco.png` · one little dog paw print representing a beloved dog, drawn with a single irregular contour around the big pad and four rounded toes. No words or other symbols.
 - `008-trajeto-rabisco.png` · a small wooden park signpost with two opposing arrow boards beside a little winding footpath and two very simple uneven trees. The upper board reads exactly “Tietê” and the lower board reads exactly “Ibirapuera”, in small pencil lettering. No other text. Keep the arrows and lettering clear at small size.
+
+## Rabiscos dos registros 009–010
+
+Os quatro desenhos foram gerados com a ferramenta integrada. O pedido comum foi:
+
+> Use case: illustration-story. Small hand-drawn travel scrapbook margin doodle. Worn sepia pencil, very few irregular lines, as quick personal sketch with pressure variation. Transparent alpha background, no paper, no haze or boxed backdrop. Tight composition legible at 26 mm, no photorealism, no logos.
+
+- `009-intimacao-rabisco.png` · A slightly open blank envelope with a sheet peeking out and a small, simple justice balance beside it. No lettering, seal, coat of arms or official format. Two motifs become one loose tiny sketch.
+- `009-cedula-rabisco.png` · One small crooked theatrical juror ballot slip with two handwritten options exactly “Absolvição” and “Condenação”, each with an empty square checkbox. No other text, no checkmark, no official formatting, with large clear words relative to the slip.
+- `010-catedral-rabisco.png` · A tiny quick front-view sketch of Catedral da Sé in São Paulo, its twin pointed Gothic towers and round central rose window. Two or three loose rays in muted lilac, gold and dusty teal colored pencil sit around the architecture. No text.
+- `010-arcos-rabisco.png` · Two loose pointed Gothic interior arches on thin columns, a few olive-green pencil leaves curling around one pillar and small soft lilac and golden strokes of light through the arches. No text.

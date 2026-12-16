@@ -322,6 +322,14 @@ button {
   :is(#aventura-004, #aventura-008) {
     --paper-tone: 115 123 96;
   }
+
+  #aventura-010 .page--left {
+    --paper-tone: 143 119 153;
+  }
+
+  #aventura-010 .page--right {
+    --paper-tone: 102 137 110;
+  }
 }
 
 @media screen and (max-width: 48rem) {
