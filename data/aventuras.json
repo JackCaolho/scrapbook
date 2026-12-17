@@ -420,6 +420,123 @@
           { "src": "assets/gravuras/014-montanha-russa-rabisco.png", "pagina": "direita", "apos": 3, "alinhamento": "direita", "linhas": 4 }
         ]
       }
+    },
+    {
+      "id": "015",
+      "demonstracao": false,
+      "titulo": "Exposição sobre o futuro tecnológico",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos fazer um rolê com o Evair, a Francisca, esposa dele, e o Bernardo, filho dos dois. Fomos conhecer uma exposição de arte que tinha como temática o futuro e a tecnologia.",
+          "A exposição tinha várias coisas interativas. Uma delas era um chapéu que você colocava na cabeça e, conforme ia se movimentando, conseguia modificar um desenho que aparecia em uma tela. Também tinha uma espécie de trombeta que funcionava como um teclado musical, além de algumas coisas relacionadas a videogames antigos.",
+          "Outra parte interessante era um ambiente em que você conseguia interagir com a projeção da sombra do próprio corpo. Tinha também uma seção em que você podia fabricar o seu próprio perfume, mas essa a gente acabou nem conhecendo por conta da quantidade de pessoas."
+        ],
+        "paginaDireita": [
+          "O maior problema dessa exposição foi justamente isso. Desde a hora em que chegamos, já pegamos bastante fila e, quando conseguimos entrar, estava tudo muito lotado.",
+          "Praticamente qualquer coisa que a gente queria experimentar tinha uma fila de pessoas esperando. E, quando finalmente chegava a nossa vez, ficava aquela sensação de que precisava fazer tudo meio apressado, porque tinha um monte de gente esperando atrás.",
+          "Eu e a Polly gostamos bastante desse tipo de exposição interativa, principalmente quando conseguimos ficar brincando e descobrindo como as coisas funcionam. Só que dessa vez não conseguimos aproveitar muito nesse sentido.",
+          "A proposta da exposição era interessante e tinha algumas coisas bem diferentes das que a gente costuma ver, mas acho que teríamos aproveitado muito mais se tivéssemos ido em um dia mais tranquilo.",
+          "Quando saímos de lá, já estávamos morrendo de fome e decidimos continuar o nosso rolê em um fliperama que também servia comida. E acabou que aproveitamos muito mais essa segunda parte do passeio."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/015-chapeu-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/015-silhueta-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda", "linhas": 5 },
+          { "src": "assets/gravuras/015-videogame-rabisco.png", "pagina": "direita", "apos": 4, "alinhamento": "direita", "linhas": 4 }
+        ]
+      }
+    },
+    {
+      "id": "016",
+      "demonstracao": false,
+      "titulo": "Bário",
+      "data": null,
+      "dataDoRegistro": "015",
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Depois de sairmos da exposição de tecnologia, fomos conhecer o Bário, um lugar que mistura restaurante com fliperama. Estávamos eu, a Polly, o Evair, a Francisca e o Bernardo.",
+          "A primeira coisa que fizemos foi comer, porque já estávamos morrendo de fome. Pedimos uns hambúrgueres e depois compramos um monte de fichas, que ficavam carregadas em um cartãozinho do próprio fliperama.",
+          "O ambiente era bem da hora, tinha bastante variedade de jogos e as máquinas eram bem novas. A gente passou muito tempo lá dentro e acabou jogando praticamente tudo que tinha.",
+          "Joguei com o Evair em uma máquina de avião, fomos naquele brinquedo em que você precisa bater com um martelo para medir a sua força e brinquei bastante com a Polly no air hockey, aquele jogo em que você fica batendo em um disquinho de um lado para o outro da mesa.",
+          "Mas um dos jogos em que mais fiquei foi o Taiko, aquele jogo japonês em que você precisa bater nos tambores acompanhando o ritmo da música."
+        ],
+        "paginaDireita": [
+          "Eu geralmente não perco no Taiko, então consegui ficar jogando um tempão utilizando uma única ficha. Fui jogando, passando de fase e continuando até literalmente enjoar do jogo. No final, nem cheguei a perder e ainda deixei a partida lá para o pessoal continuar.",
+          "A Polly também aproveitou bastante as máquinas de pinball. Ela ficou um bom tempo jogando, enquanto a gente ia experimentando os outros jogos.",
+          "Uma coisa legal do Bário é que também tinha vários brinquedos para crianças, então o Bernardo conseguiu aproveitar bastante o lugar junto com a gente. Não era um ambiente em que só os adultos tinham coisa para fazer.",
+          "Acabou que a gente passou muito mais tempo brincando do que simplesmente comendo. Compramos um monte de fichas justamente para poder experimentar os jogos sem ficar economizando muito e conseguimos aproveitar bastante o lugar.",
+          "Foi engraçado porque começamos o dia indo a uma exposição cheia de coisas interativas, mas foi justamente no fliperama que conseguimos brincar com tudo, sem aquela sensação de precisar fazer as coisas correndo.",
+          "No fim, foi um dia muito bacana com o Evair e a família dele. Gostei bastante de conhecer o Bário."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/016-hamburguer-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/016-taiko-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/016-pinball-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "esquerda", "linhas": 5 }
+        ]
+      }
+    },
+    {
+      "id": "017",
+      "demonstracao": false,
+      "titulo": "Terraço Gastro Bar",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos conhecer um restaurante chamado Terraço Gastro Bar. Uma das coisas que mais chamou a nossa atenção foi a decoração do lugar.",
+          "Para chegar ao restaurante, você precisa subir uma porrada de escadas. O ambiente tem uma temática meio envelhecida, com aqueles móveis que parecem de casa de vó, muita madeira trabalhada à mão, peças de ferro e engrenagens. Tem uma estética que quase puxa para o steampunk.",
+          "A parte central do restaurante parece muito o saguão de entrada de um hotel, com vários cantinhos para sentar e um monte de objetos decorativos espalhados pelo ambiente.",
+          "Uma coisa muito legal é que, conforme você vai subindo as escadas, encontra várias esculturas, relógios e objetos talhados em madeira. Descobrimos que muitas daquelas peças foram feitas pelo próprio dono do restaurante. Esse é um hobby dele e, ao longo dos anos em que o restaurante está aberto, ele foi criando essas coisas e colocando elas por lá."
+        ],
+        "paginaDireita": [
+          "Além de toda essa decoração, a comida estava realmente muito boa. Foi uma daquelas vezes em que a gente gostou tanto do ambiente quanto da comida.",
+          "Uma coisa engraçada aconteceu quando o cara veio atender a gente. Ele simplesmente chegou falando em inglês. Até hoje não sei se ele achou que éramos gringos ou se só queria mostrar que sabia falar inglês.",
+          "Depois de falar um monte de coisa, ele finalmente perguntou se a gente preferia inglês ou português. Escolhemos português mesmo, tadinho dele. Mas, durante o atendimento, ele ainda ficava tentando encaixar umas brincadeiras em inglês com a gente.",
+          "Ele também contou que toda terça-feira o restaurante faz uma noite especial para casais, com música ao vivo de violino e jantar à luz de velas.",
+          "Na mesma hora, eu e a Polly já ficamos naquela de: nossa, a gente tem que voltar aqui numa terça-feira!",
+          "Não era o dia dessa programação quando fomos, mas ficamos com bastante vontade de voltar. Principalmente porque gostamos muito da comida e achamos o ambiente do restaurante muito bonito."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/017-engrenagens-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/017-escadaria-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/017-violino-rabisco.png", "pagina": "direita", "apos": 3, "alinhamento": "direita", "linhas": 5 }
+        ]
+      }
+    },
+    {
+      "id": "018",
+      "demonstracao": false,
+      "titulo": "Candlelight: O Lago dos Cisnes",
+      "data": null,
+      "local": "Local a confirmar",
+      "relato": {
+        "paginaEsquerda": [
+          "Uma vez, eu e a Polly fomos assistir a uma apresentação do Candlelight de O Lago dos Cisnes, de Tchaikovsky. Além da apresentação de música clássica ao vivo, tinha também bailarinas se apresentando no palco.",
+          "A proposta era justamente juntar o balé clássico com toda aquela ambientação do Candlelight, com o palco cercado por várias velas.",
+          "Uma das coisas que achei mais bonitas foi a combinação de tudo aquilo. O palco iluminado pelas velas, as bailarinas dançando e os músicos tocando ao vivo enquanto a apresentação acontecia.",
+          "A iluminação dava uma característica muito diferente ao espetáculo. Não era aquela iluminação tradicional de uma apresentação de teatro ou de balé. As luzes das velas deixavam todo o ambiente mais aconchegante e combinavam muito com os movimentos das bailarinas."
+        ],
+        "paginaDireita": [
+          "Ter a música sendo tocada ao vivo também fez bastante diferença. Era legal poder apreciar tanto a apresentação dos músicos quanto a dança, porque as duas coisas estavam acontecendo ali, na nossa frente.",
+          "Foi um rolê bem diferente daqueles que a gente costuma fazer em exposições interativas, em que ficamos andando, brincando e mexendo nas coisas. Dessa vez, era simplesmente sentar e apreciar a apresentação.",
+          "Achei muito bonita essa proposta de juntar o balé, a música clássica e toda a ambientação do Candlelight. Foi uma apresentação bem bacana que eu e a Polly tivemos a oportunidade de assistir juntos."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/018-bailarina-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/018-partitura-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 5 },
+          { "src": "assets/gravuras/018-cisne-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "direita", "linhas": 4 }
+        ]
+      }
     }
   ]
 }

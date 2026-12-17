@@ -85,3 +85,29 @@ O gerador integrado usou o desenho de badminton do Parque do Centenário como re
 - `014-roda-gigante-rabisco.png` · A single small amusement park Ferris wheel with slender pencil spokes, a few hanging gondolas, and tiny warm golden light marks around the rim. Nearly circular, fully visible.
 - `014-xicaras-rabisco.png` · Exactly two amusement park spinning ride teacups on smaller saucers, one terracotta and one muted teal, unoccupied, each tilted slightly to read as playful motion. Add a few short curved handwritten movement marks around the saucers. A compact composition with the two cups clearly distinct.
 - `014-montanha-russa-rabisco.png` · A compact descending section of old-fashioned amusement-park roller coaster rail with one small terracotta car going down the slope, and a few thin wooden supports and short movement marks. The diagonal drop should read clearly at small size. No riders.
+
+## Desenhos dos registros 015–017
+
+O gerador integrado usou as xícaras do Parque Marisa como referência de estilo para os desenhos abaixo, com exceção do chapéu. O pedido comum foi:
+
+> Isolated colored-pencil sketch for a personal scrapbook. Use the teacups reference only for medium and finish. Visible irregular sepia pencil strokes, light crosshatching and muted colors; carefully legible but handmade. Crop loosely around a compact silhouette on actual transparent alpha, including the space between objects. No paper backdrop, ground plane, sticker outline, frame, brand marks, text, or watermark.
+
+- `015-chapeu-rabisco.png` · A single wearable technological cap shaped like a plain teal baseball cap, with a tiny electronic sensor module attached above the visor. A thin visible wire runs from that module to a small tabletop display. The display shows abstract waves and dots in faded violet, teal and ochre. The two objects form one horizontal vignette. No teacups, mugs, cookware, ornaments, stacked objects, text or labels. Personal scrapbook vignette drawn by hand in muted colored pencils: fine, slightly uneven warm sepia contours, soft visible pencil hatching, and a few gently colored areas. Compact silhouette on a true transparent alpha background, also transparent between the cap and screen. No border, paper, or background.
+- `015-videogame-rabisco.png` · A retro game console, one wired joystick with a round red button, and a tiny CRT screen with a simple pixel orbit and a few futuristic colored glints. Compact three-quarter view and unmistakably vintage hardware with playful futuristic visual hints.
+- `015-silhueta-rabisco.png` · A single anonymous standing human silhouette with one arm raised, formed by overlapping projected shapes in dusty violet, faded teal and warm peach. Suggest the crossing projection beams with small tapered pencil strokes and a softly offset second colored outline, without a room or wall.
+- `016-taiko-rabisco.png` · A recognizable Japanese Taiko rhythm arcade cabinet with a small screen and exactly two large round wooden drums side by side in front, with two clearly visible slim wooden drumsticks. Quiet ochre and terracotta with a tiny teal glint on the screen. Compact three-quarter composition.
+- `016-pinball-rabisco.png` · One vintage pinball machine with sloped glass playfield, a tiny silver ball, two visible flippers and a few softly colored bumpers. Draw it at an elevated three-quarter angle so the colorful playing surface reads at a few centimeters wide. Muted violet, teal and golden yellow details.
+- `016-hamburguer-rabisco.png` · One casual hamburger with a golden sesame bun and a single small blank arcade credit card leaning against it, with a subtle blank chip and little geometric marks, no letters or numbers. Compact arrangement, warm umber, terracotta and muted teal.
+- `017-escadaria-rabisco.png` · A small warmly aged wooden staircase in a vintage restaurant, isolated as a compact travel diary drawing. Place two antique clocks and two imaginative little carved wooden figures along the steps, around a delicately worked railing. Let the surroundings disappear into transparency.
+- `017-engrenagens-rabisco.png` · A small cluster of two interlocking iron gears, a small curved cast-iron fitting and a piece of carved wood with an ornamental groove. Readable colors in gray graphite, sepia and muted bronze, like a tiny still life of the decorations in a steampunk-influenced restaurant.
+- `017-violino-rabisco.png` · One warm brown violin and its slim bow beside a single lit candle in a simple iron holder. A few tiny warm pencil marks around the wick suggest candlelight. Small near-square intimate scrapbook composition, with no table or room behind it.
+
+## Desenhos do registro 018
+
+O gerador integrado recebeu este pedido comum:
+
+> Draw a small hand-made travel diary vignette in colored pencil: warm sepia outlines, subtle irregular marks and visible fine crosshatching, softly colored and readable. Transparent alpha around the entire isolated motif, with no paper rectangle, frame, text label, logo, or watermark.
+
+- `018-bailarina-rabisco.png` · An anonymous classical ballet dancer in a softly muted ivory and terracotta tutu, in a graceful arabesque with one leg extended. Arrange a handful of small glowing candles around the base, kept safely apart from the dancer. Isolated portrait-format vignette emphasizing the silhouette, the dress and little amber flames.
+- `018-partitura-rabisco.png` · A single warm brown classical violin and its bow resting diagonally on two slightly curled pages of sheet music, with a few hand-drawn musical notes on the staff. Compact readable composition, no lettering or title.
+- `018-cisne-rabisco.png` · One white swan calmly floating on a small patch of a blue-gray lake, with subtle short golden reflections in the ripples. Isolate a soft oval of water that fades to transparent edges. Delicate muted ochre and blue-gray colored pencil, no horizon or backdrop.
