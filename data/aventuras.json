@@ -537,6 +537,47 @@
           { "src": "assets/gravuras/018-cisne-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "direita", "linhas": 4 }
         ]
       }
+    },
+    {
+      "id": "019",
+      "demonstracao": false,
+      "titulo": "Barro na Marginal",
+      "data": null,
+      "local": "Marginal Tietê, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Esse foi um dos nossos rolês em que a gente simplesmente não conseguiu chegar a lugar nenhum, mas que acabou rendendo uma história que lembramos até hoje.",
+          "Estávamos nos preparando para sair de casa quando a Polly encostou na minha barriga e falou:",
+          "— Nossa, essa barriga tá dura. Você não tá indo no banheiro, não? Tá muito dura essa barriga!",
+          "Eu falei que estava de boa, que até estava com vontade de ir ao banheiro, mas que ia esperar chegar ao nosso destino.",
+          "Pegamos o finado JACzao, e fomos embora. Estávamos eu, a Polly, a Pâmela, Gabriel e o Kezuka.",
+          "No caminho, começou a chover bastante e o GPS começou a mandar a gente por uns caminhos muito sinistros por dentro de Guarulhos. Não tinha nem uns 30 minutos que tínhamos saído de casa e eu já estava reclamando que precisava muito ir ao banheiro, que a gente precisava chegar logo.",
+          "Até que finalmente pegamos a Marginal Tietê. Passamos pela estátua do Ayrton Senna e, mais ou menos um quilômetro depois, o JAC simplesmente quebrou. O câmbio ficou travado e ficamos parados no meio da via expressa da Marginal, com aquela chuva toda.",
+          "Começamos a procurar um guincho, mas estava difícil encontrar alguém que pudesse ir até lá. Quando finalmente conseguimos, avisaram que demoraria pelo menos uma hora para chegar.",
+          "E eu com uma puta vontade de cagar."
+        ],
+        "paginaDireita": [
+          "Chegou um momento em que comecei a considerar seriamente a possibilidade de fazer ali mesmo, no meio do mato. Avisei o pessoal que não estava mais conseguindo segurar e que ia ter que sair do carro.",
+          "Só que eu saía do carro, olhava para o lugar, não tinha coragem e voltava. Fiz isso várias vezes, até chegar num ponto em que não era mais uma questão de ter coragem ou não. Eu simplesmente não conseguia mais segurar.",
+          "Desci uma ribanceirinha que tinha ali, me segurei numa cerquinha e soltei o barro, virado para a pista da ciclofaixa do Parque do Tietê.",
+          "Usei uma das minhas meias para me limpar e voltei tranquilamente para o carro.",
+          "E, para ajudar, não demorou muito depois disso para o guincho chegar.",
+          "O cara colocou o JAC em cima do guincho e trouxe a gente de volta para casa. Eu vim na cabine, conversando com o guincheiro, enquanto o restante do pessoal veio dentro do próprio JAC, em cima do guincho.",
+          "E assim terminou o nosso passeio. Saímos de casa, pegamos chuva, ficamos parados na Marginal, perdemos uma meia e voltamos para casa sem ter chegado a lugar nenhum.",
+          "Até hoje, toda vez que passamos pela estátua do Ayrton Senna, a gente já sabe que, mais ou menos um quilômetro depois, vai chegar ao local do acontecimento.",
+          "Sempre rende aquela piadinha:",
+          "— Ó, foi aqui que você soltou aquele cagão!",
+          "A gente não conseguiu fazer absolutamente nada do que tinha planejado naquele dia, mas essa história acabou ficando muito mais na nossa memória do que provavelmente ficaria o próprio passeio."
+        ],
+        "destaque": "E eu com uma puta vontade de cagar."
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/019-carro-rabisco.png", "pagina": "esquerda", "apos": 6, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/019-meia-rabisco.png", "pagina": "direita", "apos": 3, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/019-senna-rabisco.png", "pagina": "direita", "apos": 7, "alinhamento": "direita", "linhas": 5 }
+        ]
+      }
     }
   ]
 }

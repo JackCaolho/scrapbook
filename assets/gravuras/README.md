@@ -111,3 +111,13 @@ O gerador integrado recebeu este pedido comum:
 - `018-bailarina-rabisco.png` · An anonymous classical ballet dancer in a softly muted ivory and terracotta tutu, in a graceful arabesque with one leg extended. Arrange a handful of small glowing candles around the base, kept safely apart from the dancer. Isolated portrait-format vignette emphasizing the silhouette, the dress and little amber flames.
 - `018-partitura-rabisco.png` · A single warm brown classical violin and its bow resting diagonally on two slightly curled pages of sheet music, with a few hand-drawn musical notes on the staff. Compact readable composition, no lettering or title.
 - `018-cisne-rabisco.png` · One white swan calmly floating on a small patch of a blue-gray lake, with subtle short golden reflections in the ripples. Isolate a soft oval of water that fades to transparent edges. Delicate muted ochre and blue-gray colored pencil, no horizon or backdrop.
+
+## Desenhos do registro 019
+
+O gerador integrado usou a locomotiva e os quadros das primeiras páginas como referências de traço.
+
+> Match the looseness and spareness of the supplied old notebook doodles, only as style references. A very quick slightly wonky scribble in dry dark sepia pencil, open contours with a few doubled marks and pressure variation, simplified flat forms, almost entirely bare paper revealed through actual transparent alpha even inside the drawing. No gradients, broad tonal fills, dense shading, refined rendering, perspective scene, heavy outline, graphic icon look, polished finish, logo, border, white haze or background texture. Maintain clear recognizable silhouette when printed small.
+
+- `019-carro-rabisco.png` · A little JAC J3 hatchback in simple side silhouette, paused by a road edge, two imperfect pencil circles for wheels, a few slanted rain marks and two small road dashes. Keep the roof, wheels and rain immediately readable. No exact grille or mechanical details.
+- `019-meia-rabisco.png` · One sock hanging over a low wire fence, two wonky posts, two strands of wire, three little marks of grass. Use only a few lines for the sock and cuff.
+- `019-senna-rabisco.png` · A rough tiny roadside doodle of the Ayrton Senna monument, just a standing racing silhouette with a helmet, one raised arm holding a flag and a little plinth. Beside it a much simpler small handwritten sign with ONLY the clear lowercase text '1 km' and a little right arrow. A trace of muted ochre on the helmet and terracotta on the suit is optional. [Referência do monumento](https://guarulhoscultural.com.br/wp-content/uploads/2023/11/AAPAH_Inventario-das-Obras-de-Arte.pdf#page=36)
