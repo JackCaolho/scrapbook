@@ -75,3 +75,13 @@ O gerador integrado usou os arcos da Catedral e o cofre como referências de est
 - `012-piquenique-rabisco.png` · A checkered picnic blanket spread under a lakeside tree, with a few simple snacks and a small suggestion of the calm tree-lined lake behind it. A single compact vignette, olive, blue-green and muted terracotta pencil.
 - `013-picanha-rabisco.png` · An ample oval serving platter of Brazilian sliced grilled picanha with a visible fat cap, beside a generous portion of creamy aligot with a short ribbon of melted cheese lifted by a serving spoon. Warm caramel, umber and cream colored pencil.
 - `013-mesa-rabisco.png` · An overhead view of a little restaurant table set for five, exactly five plates with simple cutlery. Off to one side, a tiny charcoal grill with muted glowing embers. Warm sepia and terracotta colored pencil with clear silhouettes.
+
+## Desenhos do registro 014
+
+O gerador integrado usou o desenho de badminton do Parque do Centenário como referência de estilo. O pedido comum foi:
+
+> Isolated hand-drawn colored-pencil vignette for the margins of a personal travel diary. Use the attached image for medium and palette only. Soft irregular hand-drawn sepia lines and visible pencil hatching, lightly colored with tobacco, faded terracotta, muted teal and a touch of ochre. Minimal, readable form, warm and unpolished, no photorealism, no graphic-outline sticker look. Single compact silhouette with generous transparent space around the edges, genuinely transparent background throughout, no paper patch, flat backdrop, border, logo or words.
+
+- `014-roda-gigante-rabisco.png` · A single small amusement park Ferris wheel with slender pencil spokes, a few hanging gondolas, and tiny warm golden light marks around the rim. Nearly circular, fully visible.
+- `014-xicaras-rabisco.png` · Exactly two amusement park spinning ride teacups on smaller saucers, one terracotta and one muted teal, unoccupied, each tilted slightly to read as playful motion. Add a few short curved handwritten movement marks around the saucers. A compact composition with the two cups clearly distinct.
+- `014-montanha-russa-rabisco.png` · A compact descending section of old-fashioned amusement-park roller coaster rail with one small terracotta car going down the slope, and a few thin wooden supports and short movement marks. The diagonal drop should read clearly at small size. No riders.

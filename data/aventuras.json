@@ -392,15 +392,33 @@
       "data": "2025-07-06",
       "local": "Local a confirmar",
       "relato": {
-        "paginaEsquerda": [],
-        "paginaDireita": []
+        "paginaEsquerda": [
+          "Nesse dia, eu, a Polly, o Felipe e a Pâmela estávamos meio sem ter o que fazer, até que surgiu a ideia de ir ao Parque Marisa. Foi aquele negócio de alguém falar: “Vamos lá no Parque Marisa?” E todo mundo topar.",
+          "O Marisa é um parque de diversões que tem roda-gigante, montanha-russa, xícaras dançantes e vários outros brinquedos. O legal desse grupo é que todo mundo gosta bastante de adrenalina, então não tinha ninguém com medo de ir nos brinquedos. Aproveitamos bastante e fomos em praticamente todos que tinham no parque.",
+          "Andamos de roda-gigante e fomos em vários brinquedos mais agitados, mas uma das coisas mais engraçadas desse dia aconteceu justamente nas xícaras dançantes.",
+          "Eu estava gravando um vídeo enquanto as xícaras giravam muito rápido. A Pâmela estava em outra xícara com o Felipe e estava com as mãos para cima. Em determinado momento, a gente simplesmente parou de enxergar ela.",
+          "No meio da gravação, eu parei e falei:",
+          "— Mano, acho que a Pâmela caiu!"
+        ],
+        "paginaDireita": [
+          "Por alguns segundos, realmente parecia que ela tinha caído do brinquedo. Com todas aquelas xícaras girando de um lado para o outro e a gente não conseguindo mais ver ela, a impressão era muito real. Obviamente ela não tinha caído, mas foi muito engraçada a situação, principalmente porque eu estava gravando justamente naquele momento.",
+          "Outra história desse dia foi a saga do Felipe com o estacionamento. Era um daqueles estacionamentos meio improvisados na rua, em que fica um cara tomando conta dos carros e cobrando para estacionar.",
+          "O Felipe colocou o carro lá em cima de uma guia e teve toda uma confusão na hora de pagar, porque o cara demorou para cobrar. Não lembro exatamente como aconteceu, mas sei que o Felipe conseguiu dar um golpe no estacionamento. Ou ele saiu sem pagar, ou acabou pagando só uma parte do valor que o cara estava cobrando.",
+          "Foi um rolê que surgiu completamente do nada, mas que a gente aproveitou bastante. Todo mundo topava ir nos brinquedos, ninguém ficava colocando muito empecilho nas coisas e conseguimos curtir praticamente tudo que tinha no parque."
+        ],
+        "destaque": "— Mano, acho que a Pâmela caiu!"
       },
       "foto": {
         "src": "assets/fotos/014-parque-marisa.jpg",
         "alt": "Selfie de quatro pessoas a bordo de um brinquedo no Parque Marisa, sob luzes roxas."
       },
       "composicao": {
-        "foto": "fim"
+        "foto": "fim",
+        "rabiscos": [
+          { "src": "assets/gravuras/014-roda-gigante-rabisco.png", "pagina": "esquerda", "apos": 1, "alinhamento": "direita", "linhas": 5 },
+          { "src": "assets/gravuras/014-xicaras-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "esquerda", "linhas": 6 },
+          { "src": "assets/gravuras/014-montanha-russa-rabisco.png", "pagina": "direita", "apos": 3, "alinhamento": "direita", "linhas": 4 }
+        ]
       }
     }
   ]
