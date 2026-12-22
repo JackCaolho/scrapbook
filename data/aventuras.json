@@ -578,6 +578,183 @@
           { "src": "assets/gravuras/019-senna-rabisco.png", "pagina": "direita", "apos": 7, "alinhamento": "direita", "linhas": 5 }
         ]
       }
+    },
+    {
+      "id": "020",
+      "demonstracao": false,
+      "titulo": "Trattoria Bruno",
+      "data": null,
+      "local": "Mogi das Cruzes — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "A Trattoria Bruno é um restaurante de comida italiana que fica em Mogi das Cruzes e que a Polly já falava há algum tempo que queria conhecer. Como era relativamente perto de casa, um dia resolvemos ir até lá.",
+          "É um restaurante bem chique, mas, ao mesmo tempo, é um espaço pequeno, mais reservado e intimista. Tem toda aquela proposta de comida fina, de um lugar mais requintado para sair e jantar a dois.",
+          "Uma coisa que achei muito bonita foi a decoração do lugar. Tinha uma espécie de corredor com uma parede inteira decorada com pequenos troncos de madeira empilhados, parecendo aqueles estoques de lenha que as pessoas fazem para acender uma fogueira.",
+          "As mesinhas tinham aquelas toalhas de tecido xadrez vermelho, bem características de restaurantes italianos. Apesar de ser um restaurante mais sofisticado, tinha uma decoração bem rústica e aconchegante. Achei muito bonita essa combinação."
+        ],
+        "paginaDireita": [
+          "A comida realmente estava muito acima do que a gente esperava. Mas, além da comida, esse restaurante ficou marcado por uma descoberta muito importante na nossa vida: a gente definitivamente não gosta de vinho.",
+          "Serviram um vinho para a gente, com todo aquele requinte que envolve servir vinho em um restaurante italiano mais sofisticado. Só que eu e a Polly simplesmente detestamos o negócio.",
+          "Foi engraçado porque estávamos em um restaurante italiano, com uma comida maravilhosa e toda aquela proposta de tomar um bom vinho acompanhando a refeição, mas descobrimos que essa definitivamente não é a nossa praia.",
+          "Tanto que, depois desse dia, a gente nunca mais quis saber de carta de vinhos quando saía para comer em algum lugar. Já entendemos que não adianta ficar inventando moda com essas coisas.",
+          "Mas, tirando a experiência com o vinho, a comida estava completamente fora do normal, de tão boa. A Polly já tinha falado várias vezes sobre conhecer esse restaurante e realmente valeu a pena ter ido."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/020-mesa-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/020-tacas-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/020-massa-rabisco.png", "pagina": "direita", "apos": 4, "alinhamento": "direita", "linhas": 5 }
+        ]
+      }
+    },
+    {
+      "id": "021",
+      "demonstracao": false,
+      "titulo": "A Toca",
+      "data": null,
+      "local": "Mogi das Cruzes — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Outro restaurante bem diferente que eu e a Polly fomos conhecer em Mogi das Cruzes foi A Toca. É um restaurante completamente temático, que tem a proposta de fazer você se sentir dentro de uma toca de Hobbit.",
+          "Uma das coisas mais legais é que eles realmente levaram essa ideia a sério na construção do ambiente. O pé-direito é bem baixo e tem alguns lugares em que você precisa até dar uma abaixadinha para passar, como se estivesse realmente andando por uma toca feita para hobbits.",
+          "O teto é todo caracterizado, as cadeiras e as mesas são de madeira, tem uns corredorezinhos estreitos e tinha até uma árvore no meio do restaurante. Achei muito da hora como aproveitaram o espaço para criar esses pequenos ambientes."
+        ],
+        "paginaDireita": [
+          "Não é simplesmente um restaurante que colocou alguns objetos de Senhor dos Anéis nas paredes para dizer que é temático. Toda a estrutura do lugar, desde o mobiliário até o cardápio, segue essa proposta de fazer você se sentir dentro de uma taverna feita para hobbits.",
+          "Uma das coisas que comemos lá foi uma porção chamada Olhos de Ogro. Eram umas bolinhas crocantes, muito gostosas, que até hoje a gente não sabe exatamente do que eram feitas. Mas o negócio era muito bom!",
+          "Eu gosto bastante quando esses restaurantes temáticos levam a brincadeira até o cardápio, colocando nomes diferentes nas comidas e fazendo com que até a hora de escolher o que comer faça parte da experiência.",
+          "É muito o tipo de lugar que eu e a Polly gostamos de conhecer. Além de sair para comer alguma coisa gostosa, a gente consegue aproveitar toda a proposta do ambiente e ficar observando os detalhes da decoração.",
+          "Foi um rolê bem divertido e um restaurante muito diferente dos que a gente costuma frequentar. E, se voltarmos lá, com certeza vou querer comer aqueles Olhos de Ogro de novo, mesmo sem saber direito o que estou comendo."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/021-porta-rabisco.png", "pagina": "esquerda", "apos": 0, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/021-taverna-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/021-olhos-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "direita", "linhas": 5 }
+        ]
+      }
+    },
+    {
+      "id": "022",
+      "demonstracao": false,
+      "titulo": "Deuses Nórdicos Restaurante",
+      "data": null,
+      "local": "Mogi das Cruzes — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, fomos eu, a Polly, o Felipe, a Pâmela e o nosso sobrinho, o Davi, conhecer o Deuses Nórdicos, um restaurante com temática medieval viking em Mogi das Cruzes.",
+          "O lugar é todo caracterizado, desde a decoração até os pratos e as bebidas que eles servem. Mas uma das coisas que achei mais legais foi que tinha vários acessórios disponíveis para a gente vestir e brincar.",
+          "Tinha cota de malha, aqueles capacetes medievais de aço, espadas e algumas outras coisas que faziam parte da temática do restaurante. Eu cheguei a vestir uma cota de malha e aproveitei para brincar um pouco com o Davi.",
+          "Pegamos as espadas e ficamos fazendo uma briguinha de espada lá dentro do restaurante. Achei muito legal poder fazer esse tipo de coisa com ele, principalmente porque não era simplesmente um lugar em que a gente ia sentar, comer e ir embora. Tinha bastante coisa para interagir e brincar."
+        ],
+        "paginaDireita": [
+          "Também tinha um trono em que você podia sentar. O legal é que esses objetos não estavam lá apenas como parte da decoração. A ideia era justamente que as pessoas pudessem utilizar as coisas e entrar um pouco na temática do lugar.",
+          "Agora, uma coisa que merece destaque nesse restaurante são os drinks. Além de serem completamente temáticos, eram realmente muito bons. Foi uma das coisas que mais gostei de lá, porque não era só aquela preocupação de fazer uma bebida que combinasse visualmente com o ambiente. Os drinks eram gostosos mesmo.",
+          "Eu gosto bastante dessa temática medieval e achei muito da hora poder vestir uma cota de malha, pegar uma espada e ficar brincando com o Davi. São umas coisas meio bobas, mas que deixam o passeio muito mais divertido.",
+          "Foi um rolê bem legal para fazer em grupo, principalmente por termos levado o Davi e conseguido brincar bastante com ele durante o passeio."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/022-armadura-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "direita", "linhas": 5 },
+          { "src": "assets/gravuras/022-espadas-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "esquerda" },
+          { "src": "assets/gravuras/022-caneca-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "direita", "linhas": 6 }
+        ]
+      }
+    },
+    {
+      "id": "023",
+      "demonstracao": false,
+      "titulo": "Tasty",
+      "data": null,
+      "local": "Shopping de Suzano — Suzano, SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Uma vez, eu e a Polly estávamos no Shopping de Suzano e vimos que tinha aberto um restaurante chamado Tasty. Resolvemos entrar para conhecer e acabamos gostando muito da comida. Era muito bem servida, bem gostosa e acabou virando, por um bom tempo, o nosso safety point.",
+          "Sabe aquele restaurante que você já conhece, sabe que vai comer bem e não precisa ficar pensando muito antes de ir? O Tasty virou exatamente isso para a gente.",
+          "Às vezes, estávamos voltando de algum passeio e batia aquela fome no caminho de casa. Aí já vinha a ideia:",
+          "— Vamos passar em Suzano e comer alguma coisa no Tasty?",
+          "Ou então íamos ao shopping comprar alguma coisa e, quando chegava a hora de comer, acabávamos indo lá também. Quando a gente queria simplesmente sair para jantar, sem necessariamente conhecer um lugar novo, o Tasty era quase sempre uma opção."
+        ],
+        "paginaDireita": [
+          "Acabou sendo também um restaurante em que comemoramos vários aniversários. Fizemos o aniversário da minha avó lá, depois o aniversário da Ângela e até o aniversário da própria Polly. Então, além dessas idas mais rotineiras, também tivemos alguns momentos especiais com a família naquele lugar.",
+          "Só que, recentemente, tivemos uma experiência que provavelmente encerrou toda a nossa história com o Tasty.",
+          "Estávamos passando por lá quando vimos uma barata andando perto da área do self-service. Depois de ver aquilo, acho muito difícil que a gente tenha vontade de comer lá novamente.",
+          "O que é uma pena, porque realmente era um restaurante de que gostávamos bastante e que acabou fazendo parte da nossa rotina durante um bom tempo.",
+          "Achei que valia a pena colocar o Tasty aqui justamente por isso. Não foi um restaurante que conhecemos em algum passeio muito específico ou que tinha alguma temática diferente. Era simplesmente o nosso feijão com arroz quando queríamos sair para comer alguma coisa.",
+          "Enquanto durou, foi um bom restaurante. Durante muito tempo, foi o nosso safety point de uma comidinha."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/023-fachada-rabisco.png", "pagina": "esquerda", "apos": 0, "alinhamento": "direita", "linhas": 6 },
+          { "src": "assets/gravuras/023-aniversario-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 5 },
+          { "src": "assets/gravuras/023-baratinha-rabisco.png", "pagina": "direita", "apos": 2, "alinhamento": "direita" }
+        ]
+      }
+    },
+    {
+      "id": "024",
+      "demonstracao": false,
+      "titulo": "Museu da Língua Portuguesa",
+      "data": null,
+      "local": "São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Nesse dia, eu e a Polly fomos conhecer o Museu da Língua Portuguesa, em São Paulo. É um museu que achei muito interessante, principalmente porque ele não fala apenas sobre a língua portuguesa, mas sobre a própria comunicação e como as línguas foram se desenvolvendo ao longo do tempo.",
+          "Uma das experiências do museu é uma apresentação dentro de uma espécie de miniteatro, como se fosse uma sessão de cinema. Tem toda uma narrativa contando a história da língua, da comunicação e da importância que as palavras têm na nossa vida.",
+          "O museu também tem vários ambientes com projeções de palavras, textos e poemas. Tinha obras de escritores famosos, como Carlos Drummond de Andrade, além de letras de músicas conhecidas que você conseguia ver em suas versões originais.",
+          "Mas uma das partes que achei mais da hora foi uma sala cheia de pilares. Cada um desses pilares tinha uma espécie de sistema de som ao redor dele, em que ficava tocando a voz de alguém falando em uma determinada língua.",
+          "Tinha gente falando em inglês, espanhol, italiano, tupi e várias outras línguas. Não era necessariamente alguém explicando alguma coisa sobre aquela língua, era simplesmente uma pessoa falando, contando alguma coisa naturalmente."
+        ],
+        "paginaDireita": [
+          "Como os pilares ficavam bem próximos uns dos outros, conforme você ia andando entre eles, começava a ouvir diferentes idiomas ao mesmo tempo. Você saía de perto de um pilar, começava a ouvir melhor o outro e ficava ali, imerso naquele monte de línguas diferentes. Achei muito da hora a forma como montaram essa experiência.",
+          "Também tinha uma parte dedicada aos diferentes sotaques brasileiros. Você conseguia ouvir pessoas falando com sotaque mineiro, nordestino, sulista, nortista e de várias outras regiões do país.",
+          "Achei interessante porque, depois de ouvir tantas línguas diferentes, você também conseguia perceber a quantidade de variações que existem dentro da nossa própria língua. A gente fala português, mas existem tantas formas diferentes de falar português dentro do próprio Brasil.",
+          "Outra coisa que gostei bastante foi uma espécie de árvore genealógica das línguas. Ela mostrava as origens de diferentes idiomas, suas ramificações e como, a partir do latim, foram surgindo línguas como o português, o espanhol e o italiano.",
+          "Era legal conseguir visualizar essas relações e entender um pouco melhor de onde vieram tantas palavras e semelhanças entre os idiomas.",
+          "Gostei bastante da forma como o museu apresenta essas informações. Em vez de simplesmente colocar um monte de textos nas paredes explicando a história da língua portuguesa, eles conseguiram criar experiências em que você ouve, observa e percebe essas diferenças na prática.",
+          "É um museu bem da hora de se visitar."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/024-folhas-rabisco.png", "pagina": "esquerda", "apos": 2, "alinhamento": "esquerda", "linhas": 4 },
+          { "src": "assets/gravuras/024-pilares-rabisco.png", "pagina": "esquerda", "apos": 3, "alinhamento": "direita", "linhas": 5 },
+          { "src": "assets/gravuras/024-arvore-rabisco.png", "pagina": "direita", "apos": 3, "alinhamento": "direita", "linhas": 6 }
+        ]
+      }
+    },
+    {
+      "id": "025",
+      "demonstracao": false,
+      "titulo": "Liberdade",
+      "data": null,
+      "local": "Liberdade, São Paulo — SP",
+      "relato": {
+        "paginaEsquerda": [
+          "Era aniversário do Kezuka e tivemos a ideia de levar ele para passar o dia na Liberdade, em São Paulo. A ideia era aproveitar um pouco desse polo de cultura japonesa que temos aqui, conhecer alguns lugares, comer umas coisas diferentes e andar bastante pelo bairro.",
+          "Durante o dia, fomos ao Sushiya, comemos algumas comidas japonesas e visitamos um lugarzinho onde o pessoal faz troca de cards de Pokémon. Também fomos comer pastel em uma pastelaria conhecida pela sua história com a origem do pastel em São Paulo.",
+          "Mas acho que a parte mais marcante desse dia foi a nossa visita ao museu da imigração japonesa.",
+          "Uma das coisas que tinha dentro do museu era um sistema de consulta digital em que você conseguia pesquisar pelos sobrenomes das famílias japonesas que imigraram para o Brasil. Apareciam os nomes das pessoas, quando elas chegaram ao país e em quais navios vieram."
+        ],
+        "paginaDireita": [
+          "O mais da hora foi que o Kezuka conseguiu encontrar o próprio avô nessa pesquisa. Conseguimos descobrir em qual navio ele veio para o Brasil. Achei muito legal a gente estar ali, conhecendo toda a história da imigração japonesa, e conseguir encontrar uma parte da história da própria família do Kezuka.",
+          "Outra parte que achei muito interessante dentro do museu era uma reprodução de uma cabaninha de barro, que mostrava como viviam alguns dos primeiros imigrantes japoneses que chegaram ao Brasil sem muita condição financeira.",
+          "Era uma construção bem simples, feita de barro mesmo, com algumas das ferramentas de trabalho que eles utilizavam naquela época. Achei muito legal terem reproduzido aquele ambiente, porque dava para ter uma noção muito melhor das condições em que aquelas pessoas viviam do que simplesmente ler um texto contando a história delas.",
+          "Andamos bastante pela Liberdade nesse dia, conhecemos vários lugarzinhos, comemos bastante e conseguimos aproveitar bem o bairro. Foi um dia muito agradável e uma forma bem legal de comemorar o aniversário do Kezuka.",
+          "De todas as coisas que fizemos, acho que encontrar o registro do navio em que o avô dele veio para o Brasil foi a coisa mais inesperada e interessante do passeio."
+        ]
+      },
+      "composicao": {
+        "rabiscos": [
+          { "src": "assets/gravuras/025-lanterna-rabisco.png", "pagina": "esquerda", "apos": 0, "alinhamento": "direita", "linhas": 4 },
+          { "src": "assets/gravuras/025-navio-rabisco.png", "pagina": "direita", "apos": 0, "alinhamento": "esquerda", "linhas": 6 },
+          { "src": "assets/gravuras/025-cabana-rabisco.png", "pagina": "direita", "apos": 1, "alinhamento": "direita", "linhas": 5 }
+        ]
+      }
     }
   ]
 }
