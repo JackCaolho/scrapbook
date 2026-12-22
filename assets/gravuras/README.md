@@ -121,3 +121,52 @@ O gerador integrado usou a locomotiva e os quadros das primeiras páginas como r
 - `019-carro-rabisco.png` · A little JAC J3 hatchback in simple side silhouette, paused by a road edge, two imperfect pencil circles for wheels, a few slanted rain marks and two small road dashes. Keep the roof, wheels and rain immediately readable. No exact grille or mechanical details.
 - `019-meia-rabisco.png` · One sock hanging over a low wire fence, two wonky posts, two strands of wire, three little marks of grass. Use only a few lines for the sock and cuff.
 - `019-senna-rabisco.png` · A rough tiny roadside doodle of the Ayrton Senna monument, just a standing racing silhouette with a helmet, one raised arm holding a flag and a little plinth. Beside it a much simpler small handwritten sign with ONLY the clear lowercase text '1 km' and a little right arrow. A trace of muted ochre on the helmet and terracotta on the suit is optional. [Referência do monumento](https://guarulhoscultural.com.br/wp-content/uploads/2023/11/AAPAH_Inventario-das-Obras-de-Arte.pdf#page=36)
+
+## Revisão dos rabiscos dos registros 001–018
+
+O gerador integrado recebeu as três gravuras aprovadas de Barro na Marginal como referências visuais diretas. O carro, a meia e a estátua com a placa deram a referência para o traço em sépia, o contorno limpo e as formas abertas. Cada gravura foi gerada individualmente, com seu próprio motivo e o pedido comum abaixo.
+
+> Match the three supplied references as a set, using their visual language only and never repeating their subjects. Make a small, convincing hand-drawn annotation in soft, warm sepia pencil. Use few confident, lightly uneven lines of varying pressure, mostly clean continuous contours with a few intentional openings, simple flat readable forms and ample empty space within the motif. Complete shapes where needed for recognition. Avoid stray construction marks, fuzzy or doubled outlines, polished icon geometry, solid fills, heavy crosshatching, detailed materials, realistic proportions or volume, gradients, faux paper and white haze. Almost monochrome; only a trace of muted color if specified. Isolated artwork with genuinely transparent alpha both outside and inside the lines, readable at 30–45 mm wide. Center the motif in a wide frame, fill the central area, leave a little safe margin. No lettering or logos.
+
+- `001-trem-rabisco-v2.png` · Little vintage steam locomotive, side view, two wheels, a short rail and one curl of smoke.
+- `002-toca-rabisco-v2.png` · Oval rabbit burrow, two bent rabbit ears peeping out, and one tiny pocket watch with hands.
+- `003-samba-rabisco-v2.png` · A tilted Brazilian cavaquinho with four strings, two music notes and three short brick marks.
+- `004-quadros-rabisco-v2.png` · Two slightly crooked hanging framed portraits, simplified anonymous faces, and three tally marks.
+- `005-cofre-rabisco-v2.png` · Round antique vault door with a three-spoke handle and two little deposit drawers, with a small key.
+- `006-vagao-rabisco-v2.png` · One vintage passenger railway carriage with simple windows, wheel pairs and a short rail, side view.
+- `007-camisetas-rabisco-v2.png` · Two same-sized matching T-shirts side by side, with the same tiny star mark on each.
+- `008-patinha-rabisco.png` · One dog paw print, four small toe pads and one larger pad, lightly penciled.
+- `010-catedral-rabisco.png` · Front silhouette of São Paulo's Catedral da Sé, with twin pointed towers, gothic portal and three short strokes suggesting projected light. Tiny ochre and faded violet accents optional.
+- `011-chale-rabisco.png` · A small wooden cabin, two simple trees and a tiny dog running past in the grass.
+- `011-lago-rabisco.png` · A quiet small pond suggested by two open curves and three ripples, a few trees and two tiny birds.
+- `012-jogos-rabisco.png` · A badminton net with two crossed rackets, one shuttlecock and a volleyball. Use only a little detail in the mesh.
+- `012-piquenique-rabisco.png` · A checkered picnic blanket with a few snacks, underneath one simple lakeside tree. Use only two ripples for the lake.
+- `013-picanha-rabisco.png` · An oval serving platter with a few overlapping slices of grilled Brazilian picanha and a side of creamy aligot lifted in one ribbon by a spoon.
+- `014-roda-gigante-rabisco.png` · A small Ferris wheel with imperfect pencil spokes, a few gondolas and a handful of light marks around its rim.
+- `014-xicaras-rabisco.png` · Exactly two different amusement ride teacups on saucers, each tilted slightly, with small curved motion strokes.
+- `014-montanha-russa-rabisco.png` · A miniature roller coaster car rolling down a short sloping rail with a few open wooden supports.
+- `015-chapeu-rabisco.png` · A plain cap with one sensor and a thin visible wire attached to a little screen showing just two abstract curves.
+- `015-silhueta-rabisco.png` · One anonymous standing figure with an arm raised, with a couple of slightly offset outlines suggesting a projection. A touch of faded violet optional.
+- `015-videogame-rabisco.png` · A retro game console, one wired joystick and a small CRT with a little orbit on the screen.
+- `016-hamburguer-rabisco.png` · One hamburger with a sesame bun and one small blank arcade credit card next to it.
+- `016-taiko-rabisco.png` · A plain arcade cabinet with two round taiko drums in front and two drumsticks. Simple front three-quarter silhouette, no logos or character art.
+- `016-pinball-rabisco.png` · A little pinball machine, sloping from the back, with two flippers and three bumpers suggested in pencil.
+- `017-engrenagens-rabisco.png` · Two interlocking gears, one small curved piece of iron and a short piece of wood with a decorative groove.
+- `017-escadaria-rabisco.png` · A cropped view of a short wooden staircase, two antique clocks and two small wooden carvings. A few open lines suggest the railing.
+- `017-violino-rabisco.png` · A violin and its bow beside one lit candle in a little holder, with two stray marks of light.
+- `018-bailarina-rabisco.png` · A classical ballet dancer in arabesque, with a little tutu and three tiny candles loosely indicated at the base. No facial detail.
+- `018-partitura-rabisco.png` · A violin and bow lying diagonally on one piece of sheet music with three little note shapes.
+- `018-cisne-rabisco.png` · One swan on a little patch of water suggested by five broken ripples and two faint ochre glints.
+
+Os três desenhos a seguir usaram a mesma referência visual, com uma instrução específica para o texto de cada motivo.
+
+> Match the three supplied references as a set, using their visual language only and never repeating their subjects. Make a small, convincing hand-drawn annotation in soft, warm sepia pencil. Use few confident, lightly uneven lines of varying pressure, mostly clean continuous contours with a few intentional openings, simple flat readable forms and ample empty space within the motif. Complete shapes where needed for recognition. Avoid stray construction marks, fuzzy or doubled outlines, polished icon geometry, solid fills, heavy crosshatching, detailed materials, realistic proportions or volume, gradients, faux paper and white haze. Almost monochrome; only a trace of muted color if specified. Isolated artwork with genuinely transparent alpha both outside and inside the lines, readable at 30–45 mm wide. Center the motif in a wide frame, fill the central area, leave a little safe margin. Write only the words specified for this motif; if none specified, leave it without words. No logos.
+
+- `008-trajeto-rabisco.png` · A small rustic wooden sign at a split in a park path with a couple of loose tree silhouettes. Use exactly two short, legibly penciled arrow boards, upper board reading 'Tietê' and pointing left, lower board reading 'Ibirapuera' pointing right. Preserve both words exactly; keep the letters clear at book size.
+- `009-cedula-rabisco.png` · One little ballot of a mock trial, drawn as the outline of a slightly irregular scrap of paper. Exactly two clearly legible ballot choices, each on its own line with an empty checkbox. Write 'Absolvição' on the first line and 'Condenação' on the second line, with these exact spellings and accents. No other text.
+- `009-intimacao-rabisco.png` · One slightly open envelope with a formal summons paper just peeking out and a miniature simple set of justice scales alongside it. Indicate only a few blank horizontal lines on the paper, no letters.
+
+A mesa e os arcos foram gerados sobre branco uniforme. Na preparação dos PNGs, o branco foi convertido em transparência para deixar visível a textura da página.
+
+- `010-arcos-rabisco.png` · A finished little notebook pencil annotation in the spare hand-drawn style of the three references. Two pointed gothic arches suggested by a few clear slightly irregular thin brown pencil contours, a little vine with three leaves by one column, two faint short light strokes. No architectural detail or scenery. On pure solid white #FFFFFF, only sepia graphite lines, no paper grain, no gradient, no shadow, no grey mist, no lighting effects or vignette. The open areas beneath and around the arches must be flat white. Do not repeat objects from the references.
+- `013-mesa-rabisco.png` · On an absolutely solid pure white #FFFFFF background, draw a tiny scrapbook doodle in fine warm sepia pencil. A dinner table seen from above, five plates marked with five small circles, a few cutlery strokes, and a tiny kettle charcoal barbecue on the right. Sparse legible slightly irregular pencil contours like a small thumbnail drawn in the margin of a diary, complete intentional shapes. Only two tones: warm sepia pencil strokes and untouched pure white #FFFFFF empty area. No effects, shadows, paper grain, wash, gradient, mockup, brown patches, smudges or lighting. Landscape with empty white margins.
